@@ -165,11 +165,13 @@ class _LessonTile extends StatelessWidget {
             vertical: 8,
           ),
           leading: SizedBox(
-            width: 28,
-            child: Text(
-              '${lesson.number}',
-              textAlign: TextAlign.center,
-              style: t.headlineMedium!.copyWith(color: Tones.primary),
+            width: 36,
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                '${lesson.number}',
+                style: t.headlineMedium!.copyWith(color: Tones.primary),
+              ),
             ),
           ),
           title: Text(lesson.title, style: t.titleMedium),
