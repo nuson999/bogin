@@ -1,0 +1,87 @@
+{
+  "id": "a1-04",
+  "level": "1A",
+  "number": 4,
+  "title": "Qayerga borasiz?",
+  "titleKo": "어디에 가요?",
+  "goal": "Harakatni aytasiz va kim qayerga borishini soʻraysiz.",
+  "words": [
+    {"id": "gada", "ko": "가다", "uz": "bormoq"},
+    {"id": "oda", "ko": "오다", "uz": "kelmoq"},
+    {"id": "boda", "ko": "보다", "uz": "koʻrmoq", "homograph": "1"},
+    {"id": "meokda", "ko": "먹다", "uz": "yemoq", "homograph": "2"},
+    {"id": "masida", "ko": "마시다", "uz": "ichmoq"},
+    {"id": "jada", "ko": "자다", "uz": "uxlamoq"},
+    {"id": "ilda", "ko": "읽다", "uz": "oʻqimoq (kitobni)", "note": "[익따] deb oʻqiladi. 읽어요 esa — [일거요]."},
+    {"id": "hakgyo", "ko": "학교", "uz": "maktab; oʻqish joyi", "note": "Talabalar universitetni ham koʻpincha shunday ataydi."},
+    {"id": "sijang", "ko": "시장", "uz": "bozor", "homograph": "4"},
+    {"id": "eunhaeng", "ko": "은행", "uz": "bank"},
+    {"id": "oneul", "ko": "오늘", "uz": "bugun"},
+    {"id": "bap", "ko": "밥", "uz": "ovqat; pishgan guruch"}
+  ],
+  "grammar": [
+    {
+      "id": "present",
+      "title": "아요 / 어요  ↔  -aman, -yapman",
+      "body": "Lugʻatdagi feʼl 다 bilan tugaydi, xuddi “-moq” kabi. 다 ni olib tashlab, oxirgi unliga qaraymiz: ㅏ yoki ㅗ boʻlsa — 아요, boshqa unli boʻlsa — 어요. Faqat 하다 bu qoidaga kirmaydi, u keyingi darsda.",
+      "examples": [
+        {"id": "ex1", "ko": "저는 지금 밥 먹{어요|tense}.", "uz": "Men hozir ovqat ye{yapman|tense}."},
+        {"id": "ex2", "ko": "민준 씨는 책 읽{어요|tense}?", "uz": "Minjun kitob oʻqi{ydi|tense}mi?"}
+      ],
+      "trap": "Bitta shakl hamma shaxsga yetadi: “-aman”, “-asiz”, “-adi” — hammasi 아요/어요. Koreyschada “yeyman” ham, “yeyapman” ham koʻpincha bir xil: 먹어요."
+    },
+    {
+      "id": "contract",
+      "title": "Unlilar qoʻshilib ketadi: 가요, 와요, 봐요",
+      "body": "Negiz unli bilan tugasa, u koʻpincha 아요/어요 bilan birlashadi: 가다 — 가요, 자다 — 자요, 오다 — 와요, 보다 — 봐요, 마시다 — 마셔요.",
+      "examples": [
+        {"id": "ex3", "ko": "저는 집에 {가요|tense}.", "uz": "Men uyga bor{aman|tense}."},
+        {"id": "ex4", "ko": "친구가 {와요|tense}.", "uz": "Doʻstim kel{yapti|tense}."}
+      ],
+      "trap": "Bu yerda qisqa shakllar ishlatiladi: 가아요, 오아요 deyilmaydi. Shuning uchun 가요, 와요, 봐요, 마셔요 ni tayyor holda yodlang."
+    },
+    {
+      "id": "to",
+      "title": "에 가요  ↔  -ga boraman",
+      "body": "가다 (bormoq) va 오다 (kelmoq) bilan 에 yoʻnalishni bildiradi: “-ga”.",
+      "examples": [
+        {"id": "ex5", "ko": "시장{에|place} 가요.", "uz": "Bozor{ga|place} boraman."},
+        {"id": "ex6", "ko": "어디{에|place} 가요?", "uz": "Qayer{ga|place} borasiz?"}
+      ],
+      "trap": "Oʻzbekchada “-da” va “-ga” boshqa-boshqa, koreyschada ikkalasi ham 에. Maʼnosini feʼl ochadi: 있어요 bilan “-da”, 가요/와요 bilan “-ga”."
+    }
+  ],
+  "dialogue": {
+    "scene": "Minjun Malikani koʻchada uchratdi.",
+    "lines": [
+      {"who": "민준", "ko": "말리카 씨, 어디{에|place} {가요|tense}?", "uz": "Malika, qayer{ga|place} ket{yapsiz|tense}?"},
+      {"who": "말리카", "ko": "시장{에|place} {가요|tense}. 민준 씨는 어디{에|place} {가요|tense}?", "uz": "Bozor{ga|place} ket{yapman|tense}. Siz-chi, Minjun, qayer{ga|place} ket{yapsiz|tense}?"},
+      {"who": "민준", "ko": "저는 은행{에|place} {가요|tense}.", "uz": "Men bank{ka|place} ket{yapman|tense}."},
+      {"who": "말리카", "ko": "오늘 학교{에|place} {와요|tense}?", "uz": "Bugun maktab{ga|place} kel{asiz|tense}mi?"},
+      {"who": "민준", "ko": "네, 학교{에|place} {가요|tense}.", "uz": "Ha, maktab{ga|place} bor{aman|tense}."}
+    ],
+    "note": "Bir harakat ikki xil aytildi: Malika 와요 (kelasizmi) deb soʻradi, chunki oʻzi ham oʻsha yerda boʻladi. Minjun esa hozir u yerda emas, shuning uchun 가요 (boraman) dedi."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“ichmoq” koreyschada qanday boʻladi?", "options": ["먹다", "마시다", "자다"], "answer": 1},
+    {"type": "choice", "prompt": "보다 qanday shaklga kiradi?", "options": ["보어요", "봐요", "바요"], "answer": 1, "why": "ㅗ + 아요 birlashib, ㅘ boʻladi."},
+    {"type": "cloze", "ko": "저는 지금 밥 먹{어요|tense}.", "uz": "Men hozir ovqat yeyapman.", "options": ["아요", "어요"], "why": "먹 dagi unli ㅓ, shuning uchun 어요."},
+    {"type": "cloze", "ko": "은행{에|place} 가요.", "uz": "Bankka boraman.", "options": ["에", "이"], "why": "가다 bilan “-ga” — 에."},
+    {"type": "choice", "prompt": "오다 qanday shaklga kiradi?", "options": ["와요", "오어요", "워요"], "answer": 0, "why": "ㅗ + 아요 birlashib, ㅘ boʻladi."},
+    {"type": "order", "uz": "Bugun maktabga boraman.", "tiles": ["오늘", "학교에", "가요"], "extra": ["학교가"], "also": ["학교에 오늘 가요"]},
+    {"type": "order", "uz": "Qayerga ketyapsiz?", "tiles": ["어디에", "가요?"], "extra": ["뭐"]},
+    {"type": "choice", "prompt": "마셔요", "options": ["uxlayapman", "ichyapman", "kelyapman"], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "저는 지금 밥 먹{어요|tense}.", "uz": "Men hozir ovqat yeyapman. (먹다)"},
+      {"id": "c2", "ko": "집에 {가요|tense}.", "uz": "Uyga boraman. (가다)"},
+      {"id": "c3", "ko": "친구가 {와요|tense}.", "uz": "Doʻstim kelyapti. (오다)"},
+      {"id": "c4", "ko": "시장{에|place} 가요.", "uz": "Bozorga boraman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "어디에 가요?", "uz": "Qayerga borasiz?"},
+      {"id": "s2", "ko": "오늘 학교에 가요.", "uz": "Bugun maktabga boraman."}
+    ]
+  }
+}

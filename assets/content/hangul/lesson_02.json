@@ -4,7 +4,7 @@
   "number": 2,
   "title": "Birinchi undoshlar",
   "titleKo": "ㄱ ㄴ ㄷ ㄹ ㅁ",
-  "goal": "Beshta undoshni oʻrganasiz va birinchi soʻzlarni oʻqiysiz.",
+  "goal": "Beshta undoshni oʻrganasiz va yangi soʻzlarni oʻqiysiz.",
   "letters": [
     {
       "title": "ㄱ ㄴ ㄷ ㄹ ㅁ",
@@ -21,7 +21,7 @@
       "title": "Boʻgʻin yigʻamiz",
       "body": "Undoshni toping, keyin unlini qoʻshing. Unli oʻngda ham, tagda ham boʻlishi mumkin.",
       "practice": {"고": "go", "기": "gi", "거": "geo", "너": "neo", "누": "nu", "노": "no", "두": "du", "도": "do", "리": "ri", "로": "ro", "모": "mo", "무": "mu"},
-      "trap": "Soʻz boshidagi ㄱ va ㄷ sof “g” va “d” emas, lekin oʻzbekcha “k” va “t” kabi kuchli havo bilan ham aytilmaydi. Tinglang va takrorlang."
+      "trap": "Soʻz boshidagi ㄱ va ㄷ sof “g” va “d” emas, lekin “k” va “t”dan yumshoqroq aytiladi. Tinglang va takrorlang."
     }
   ],
   "words": [

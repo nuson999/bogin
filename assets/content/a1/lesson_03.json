@@ -1,0 +1,88 @@
+{
+  "id": "a1-03",
+  "level": "1A",
+  "number": 3,
+  "title": "Vaqtingiz bormi?",
+  "titleKo": "시간이 있어요?",
+  "goal": "Nima borligini, nima yoʻqligini va narsa qayerda ekanini aytasiz.",
+  "words": [
+    {"id": "itda", "ko": "있어요", "uz": "bor", "lemma": "있다", "homograph": "1", "note": "Lugʻatda 있다 shaklida turadi."},
+    {"id": "eopda", "ko": "없어요", "uz": "yoʻq", "lemma": "없다", "homograph": "1", "note": "있어요 soʻzining aksi. Lugʻatda 없다. “Ha”ning aksi boʻlgan “yoʻq” esa — 아니요."},
+    {"id": "sigan", "ko": "시간", "uz": "vaqt"},
+    {"id": "don", "ko": "돈", "uz": "pul", "homograph": "1"},
+    {"id": "jip", "ko": "집", "uz": "uy"},
+    {"id": "bang", "ko": "방", "uz": "xona"},
+    {"id": "chaeksang", "ko": "책상", "uz": "yozuv stoli"},
+    {"id": "gyosil", "ko": "교실", "uz": "sinfxona"},
+    {"id": "hwajangsil", "ko": "화장실", "uz": "hojatxona"},
+    {"id": "eodi", "ko": "어디", "uz": "qayer"},
+    {"id": "jigeum", "ko": "지금", "uz": "hozir"},
+    {"id": "wi", "ko": "위", "uz": "ust, ustki tomon", "note": "책상 위 — stol usti."}
+  ],
+  "grammar": [
+    {
+      "id": "exist",
+      "title": "있어요 / 없어요  ↔  bor / yoʻq",
+      "body": "Narsa borligini 있어요, yoʻqligini 없어요 bildiradi. Bor yoki yoʻq boʻlgan narsaga 이/가 qoʻshiladi: undoshdan keyin — 이, unlidan keyin — 가.",
+      "examples": [
+        {"id": "ex1", "ko": "시간{이|subject} 있어요.", "uz": "Vaqt bor."},
+        {"id": "ex2", "ko": "의사{가|subject} 없어요.", "uz": "Shifokor yoʻq."}
+      ],
+      "trap": "Bu yerda oʻzbekchada bosh kelishik qoʻshimchasi yoʻq, koreyschada esa 이/가 bor. Ogʻzaki nutqda u baʼzan tushib qoladi, lekin avval toʻliq aytishni oʻrganing."
+    },
+    {
+      "id": "have",
+      "title": "저는 ... 있어요  ↔  menda ... bor",
+      "body": "“Menda telefon bor” demoqchi boʻlsangiz, 저는 bilan boshlang. Oʻzbekchadagi “-da” bu yerda tarjima qilinmaydi.",
+      "examples": [
+        {"id": "ex3", "ko": "저{는|topic} 우산{이|subject} 있어요.", "uz": "Menda soyabon bor."},
+        {"id": "ex4", "ko": "민준 씨{는|topic} 시간{이|subject} 없어요.", "uz": "Minjunning vaqti yoʻq."}
+      ],
+      "trap": "“Menda”, “mening” — ikkalasi ham bu gapda 저는 boʻladi: gap men haqimda, keyin nima borligi aytiladi."
+    },
+    {
+      "id": "place",
+      "title": "에  ↔  -da",
+      "body": "Narsa yoki odam qayerda ekanini 에 koʻrsatadi, xuddi “-da” kabi. 에 undosh yoki unlidan keyin oʻzgarmaydi.",
+      "examples": [
+        {"id": "ex5", "ko": "친구는 교실{에|place} 있어요.", "uz": "Doʻstim sinfxona{da|place}."},
+        {"id": "ex6", "ko": "책은 책상 위{에|place} 있어요.", "uz": "Kitob stol usti{da|place}."}
+      ],
+      "trap": "Oʻzbekchada “doʻstim sinfxonada” deyish yetarli. Koreyschada esa 있어요 albatta aytiladi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Malika Minjunga qoʻngʻiroq qildi. Sumkasini qidiryapti.",
+    "lines": [
+      {"who": "말리카", "ko": "민준 씨, 지금 어디{에|place} 있어요?", "uz": "Minjun, hozir qayer{da|place}siz?"},
+      {"who": "민준", "ko": "교실{에|place} 있어요.", "uz": "Sinfxona{da|place}man."},
+      {"who": "말리카", "ko": "교실{에|place} 제 가방{이|subject} 있어요?", "uz": "Sinfxona{da|place} mening sumkam bormi?"},
+      {"who": "민준", "ko": "네, 책상 위{에|place} 있어요.", "uz": "Ha, stol usti{da|place}."},
+      {"who": "말리카", "ko": "우산{도|join} 있어요?", "uz": "Soyabon {ham|join} bormi?"},
+      {"who": "민준", "ko": "아니요, 우산은 없어요.", "uz": "Yoʻq, soyabon yoʻq."}
+    ],
+    "note": "Oxirgi gapda 우산은 deyilgan: sumka bor, soyabon esa yoʻq. Solishtirganda 이/가 oʻrniga 은/는 keladi."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“vaqt” koreyschada qanday boʻladi?", "options": ["시간", "지금", "교실"], "answer": 0},
+    {"type": "choice", "prompt": "화장실", "options": ["yozuv stoli", "hojatxona", "xona"], "answer": 1},
+    {"type": "cloze", "ko": "돈{이|subject} 없어요.", "uz": "Pul yoʻq.", "options": ["이", "가"], "why": "돈 undosh (ㄴ) bilan tugaydi, shuning uchun 이."},
+    {"type": "cloze", "ko": "교실{에|place} 있어요.", "uz": "Sinfxonadaman.", "options": ["에", "이"], "why": "Qayerda ekani 에 bilan aytiladi."},
+    {"type": "cloze", "ko": "저{는|topic} 휴대폰이 있어요.", "uz": "Menda telefon bor.", "options": ["에", "는"], "why": "“Menda” bu gapda 저에 emas, 저는."},
+    {"type": "order", "uz": "Kitob stol ustida.", "tiles": ["책은", "책상", "위에", "있어요"], "extra": ["위가"], "why": "Avval 책상 (stol), keyin 위 (ust). Tartib oʻzbekchadagidek."},
+    {"type": "order", "uz": "Vaqtingiz bormi?", "tiles": ["시간이", "있어요?"], "extra": ["시간에"]},
+    {"type": "choice", "prompt": "Doʻstingiz “어디에 있어요?” deb soʻradi. Nima deysiz?", "options": ["집에 있어요.", "시간이 있어요.", "네, 있어요."], "answer": 0}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "시간{이|subject} 있어요.", "uz": "Vaqt bor."},
+      {"id": "c2", "ko": "의사{가|subject} 없어요.", "uz": "Shifokor yoʻq."},
+      {"id": "c3", "ko": "친구는 교실{에|place} 있어요.", "uz": "Doʻstim sinfxonada."},
+      {"id": "c4", "ko": "저{는|topic} 우산이 있어요.", "uz": "Menda soyabon bor."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "지금 어디에 있어요?", "uz": "Hozir qayerdasiz?"},
+      {"id": "s2", "ko": "시간이 없어요.", "uz": "Vaqtim yoʻq."}
+    ]
+  }
+}

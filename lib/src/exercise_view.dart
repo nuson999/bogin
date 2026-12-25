@@ -46,7 +46,10 @@ class _ExerciseViewState extends State<ExerciseView> {
     ChoiceExercise(:final answer) => _picked == answer,
     ClozeExercise(:final answer) => _options[_picked!] == answer,
     ListenExercise(:final ko) => _options[_picked!] == ko,
-    OrderExercise() => _order.map((i) => _options[i]).join(' ') == _answer,
+    OrderExercise(:final also) => [
+      _answer,
+      ...also,
+    ].contains(_order.map((i) => _options[i]).join(' ')),
   };
 
   @override

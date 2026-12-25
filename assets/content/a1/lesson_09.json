@@ -1,0 +1,88 @@
+{
+  "id": "a1-09",
+  "level": "1A",
+  "number": 9,
+  "title": "Kecha nima qildingiz?",
+  "titleKo": "어제 뭐 했어요?",
+  "goal": "Oʻtgan ishlar haqida gapirasiz va soʻraysiz.",
+  "words": [
+    {"id": "eoje", "ko": "어제", "uz": "kecha"},
+    {"id": "jumal", "ko": "주말", "uz": "dam olish kunlari"},
+    {"id": "jinanju", "ko": "지난주", "uz": "oʻtgan hafta"},
+    {"id": "sukje", "ko": "숙제", "uz": "uy vazifasi"},
+    {"id": "cheongso", "ko": "청소하다", "uz": "tozalamoq, yigʻishtirmoq"},
+    {"id": "sanchaek", "ko": "산책하다", "uz": "sayr qilmoq"},
+    {"id": "baeuda", "ko": "배우다", "uz": "oʻrganmoq"},
+    {"id": "nolda", "ko": "놀다", "uz": "oʻynamoq, vaqtni chogʻ oʻtkazmoq"},
+    {"id": "sajin", "ko": "사진", "uz": "surat, foto", "homograph": "7"},
+    {"id": "jjikda", "ko": "찍다", "uz": "suratga olmoq", "homograph": "2"},
+    {"id": "geurigo", "ko": "그리고", "uz": "va, keyin", "note": "Ikki gapni bogʻlaydi. Ikki ot orasida esa 하고 keladi."},
+    {"id": "jaemi", "ko": "재미있다", "uz": "qiziqarli boʻlmoq"}
+  ],
+  "grammar": [
+    {
+      "id": "past",
+      "title": "았어요 / 었어요  ↔  -dim, -dingiz, -di",
+      "body": "Oʻtgan zamonni yasash oson: hozirgi shakldan 요 ni olib, ㅆ어요 qoʻshing. 가요 — 갔어요, 먹어요 — 먹었어요, 봐요 — 봤어요, 해요 — 했어요.",
+      "examples": [
+        {"id": "ex1", "ko": "어제 시장에 {갔어요|tense}.", "uz": "Kecha bozorga bor{dim|tense}."},
+        {"id": "ex2", "ko": "아침에 빵을 먹{었어요|tense}.", "uz": "Ertalab non ye{dim|tense}."}
+      ],
+      "trap": "Oʻzbekchada “-dim”, “-dingiz”, “-di” shaxsni koʻrsatadi. Koreyschada bitta shakl hammaga yetadi, kim ekani vaziyatdan bilinadi."
+    },
+    {
+      "id": "past-question",
+      "title": "했어요?  ↔  qildingizmi?",
+      "body": "Oʻtgan zamondagi savolda ham faqat ovoz koʻtariladi. 해요 uslubida “-mi”ga mos qoʻshimcha yoʻq.",
+      "examples": [
+        {"id": "ex3", "ko": "숙제를 {했어요|tense}{?|question}", "uz": "Uy vazifasini qil{dingiz|tense}{mi|question}?"},
+        {"id": "ex4", "ko": "주말에 뭐 {했어요|tense}?", "uz": "Dam olish kunlari nima qil{dingiz|tense}?"}
+      ],
+      "trap": "“Ha, qildim” — 네, 했어요. Savol va javob bir xil yoziladi, farqi ohangda."
+    },
+    {
+      "id": "was",
+      "title": "이었어요 / 였어요, 있었어요  ↔  edi, bor edi",
+      "body": "이에요/예요 ning oʻtgan zamoni: undoshdan keyin — 이었어요, unlidan keyin — 였어요. 있어요 — 있었어요, 없어요 — 없었어요.",
+      "examples": [
+        {"id": "ex5", "ko": "저는 학생{이었어요|copula}.", "uz": "Men talaba {edim|copula}."},
+        {"id": "ex6", "ko": "어제는 시간이 없{었어요|tense}.", "uz": "Kecha vaqtim yoʻq {edi|tense}."}
+      ],
+      "trap": "“Yoʻq edi” deganda “edi”ni alohida soʻz bilan tarjima qilmang: 없었어요 — bitta soʻz."
+    }
+  ],
+  "dialogue": {
+    "scene": "Dushanba kuni Minjun va Malika dam olish kunlari haqida gaplashmoqda.",
+    "lines": [
+      {"who": "민준", "ko": "말리카 씨, 주말에 뭐 {했어요|tense}?", "uz": "Malika, dam olish kunlari nima qil{dingiz|tense}?"},
+      {"who": "말리카", "ko": "친구하고 공원에서 산책{했어요|tense}. 그리고 사진을 찍{었어요|tense}.", "uz": "Doʻstim bilan parkda sayr qil{dim|tense}. Keyin suratga ol{dim|tense}."},
+      {"who": "민준", "ko": "재미있{었어요|tense}{?|question}", "uz": "Qiziqarli boʻl{di|tense}{mi|question}?"},
+      {"who": "말리카", "ko": "네, 재미있{었어요|tense}. 민준 씨는요?", "uz": "Ha, qiziqarli boʻl{di|tense}. Siz-chi, Minjun?"},
+      {"who": "민준", "ko": "저는 집을 청소{했어요|tense}. 그리고 한국 영화를 {봤어요|tense}.", "uz": "Men uyni yigʻishtir{dim|tense}. Keyin koreys filmini koʻr{dim|tense}."}
+    ],
+    "note": "주말 va 아침 soʻzlariga 에 qoʻshiladi, 어제 soʻziga esa qoʻshilmaydi: 주말에, 아침에, lekin 어제."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“kecha” koreyschada qanday boʻladi?", "options": ["오늘", "어제", "지금"], "answer": 1},
+    {"type": "choice", "prompt": "숙제", "options": ["uy vazifasi", "surat", "oʻtgan hafta"], "answer": 0},
+    {"type": "cloze", "ko": "어제 학교에 {갔어요|tense}.", "uz": "Kecha maktabga bordim.", "options": ["가요", "갔어요"], "why": "“Kecha” bor, demak, oʻtgan zamon."},
+    {"type": "cloze", "ko": "어제 책을 읽{었어요|tense}.", "uz": "Kecha kitob oʻqidim.", "options": ["었어요", "았어요"], "why": "읽 dagi unli ㅣ, shuning uchun 었어요."},
+    {"type": "cloze", "ko": "저는 의사{였어요|copula}.", "uz": "Men shifokor edim.", "options": ["이었어요", "였어요"], "why": "의사 unli bilan tugaydi, shuning uchun 였어요."},
+    {"type": "order", "uz": "Kecha uy vazifasini qildim.", "tiles": ["어제", "숙제를", "했어요"], "extra": ["어제에"], "also": ["숙제를 어제 했어요"], "why": "어제 ga 에 qoʻshilmaydi."},
+    {"type": "order", "uz": "Dam olish kunlari nima qildingiz?", "tiles": ["주말에", "뭐", "했어요?"], "extra": ["누구"]},
+    {"type": "choice", "prompt": "보다 ning oʻtgan zamoni qaysi?", "options": ["보었어요", "봤어요", "봐어요"], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "어제 시장에 {갔어요|tense}.", "uz": "Kecha bozorga bordim. (가다)"},
+      {"id": "c2", "ko": "아침에 빵을 먹{었어요|tense}.", "uz": "Ertalab non yedim. (먹다)"},
+      {"id": "c3", "ko": "한국 영화를 {봤어요|tense}.", "uz": "Koreys filmini koʻrdim. (보다)"},
+      {"id": "c4", "ko": "숙제를 {했어요|tense}.", "uz": "Uy vazifasini qildim. (하다)"},
+      {"id": "c5", "ko": "저는 학생{이었어요|copula}.", "uz": "Men talaba edim."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "주말에 뭐 했어요?", "uz": "Dam olish kunlari nima qildingiz?"},
+      {"id": "s2", "ko": "어제는 시간이 없었어요.", "uz": "Kecha vaqtim yoʻq edi."}
+    ]
+  }
+}

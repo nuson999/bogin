@@ -15,7 +15,7 @@
         {"id": "ng", "ko": "ㅇ", "say": "강", "read": "gang", "uz": "“Tong” soʻzidagi “ng” kabi. Bu oʻrinda ㅇ oʻqiladi."},
         {"id": "l", "ko": "ㄹ", "say": "물", "read": "mul", "uz": "“L” kabi."},
         {"id": "k", "ko": "ㄱ", "say": "국", "read": "guk", "uz": "Yopiq “k”. ㅋ va ㄲ ham shu yerda shunday oʻqiladi."},
-        {"id": "t", "ko": "ㄷ", "say": "곧", "read": "got", "uz": "Yopiq “t”. ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ ham shu yerda shunday oʻqiladi: 옷 — ot."},
+        {"id": "t", "ko": "ㄷ", "say": "곧", "read": "got", "uz": "Yopiq “t”. ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ ham shu yerda shunday oʻqiladi: 옷 — ot (“oʻt” soʻziga oʻxshash)."},
         {"id": "p", "ko": "ㅂ", "say": "집", "read": "jip", "uz": "Yopiq “p”. ㅍ ham shu yerda shunday oʻqiladi."}
       ],
       "trap": "Oxirgi “k”, “t”, “p”da havo chiqarilmaydi: til yoki lab yopiladi va shu holatda qoladi."
@@ -24,11 +24,11 @@
       "title": "Undosh keyingi boʻgʻinga oʻtadi",
       "body": "받침dan keyin ㅇ bilan boshlangan boʻgʻin kelsa, undosh oʻsha boʻgʻinga oʻtib oʻqiladi. Oʻzbekchada ham shunday: “kitob” + “im” — “ki-to-bim”.",
       "practice": {"옷이": "o-si", "문을": "mu-neul", "책이": "chae-gi", "집에": "ji-be"},
-      "trap": "Yozuv oʻzgarmaydi, faqat oʻqilishi oʻzgaradi. ㅇ tagida turgan boʻlsa, u keyingi boʻgʻinga oʻtmaydi."
+      "trap": "Yozuv oʻzgarmaydi, faqat oʻqilishi oʻzgaradi. ㅇ tagida turgan boʻlsa, u keyingi boʻgʻinga oʻtmaydi. ㅎ esa bu holatda oʻqilmaydi: 좋아 — jo-a."
     },
     {
       "title": "Tovush qoʻshnisiga moslashadi",
-      "body": "ㅂ, ㄷ, ㄱ harflaridan keyin ㄴ yoki ㅁ kelsa, ular “m”, “n”, “ng” kabi oʻqiladi. Shuning uchun 감사합니다 yozuvidagi 합 “ham” deb oʻqiladi.",
+      "body": "Boʻgʻin oxiridagi ㅂ, ㄷ, ㄱ dan keyin ㄴ yoki ㅁ kelsa, ㅂ — “m”, ㄷ — “n”, ㄱ — “ng” deb oʻqiladi. Shuning uchun 감사합니다 yozuvidagi 합 “ham” deb oʻqiladi.",
       "trap": "Buni qoida qilib yodlash shart emas. Koʻp uchraydigan soʻzlarni eshitib oʻrganing."
     }
   ],
@@ -46,7 +46,7 @@
     {"type": "listen", "ko": "물", "options": ["문", "물", "무"]},
     {"type": "listen", "ko": "밤", "options": ["밤", "방", "반"]},
     {"type": "choice", "prompt": "옷 qanday oʻqiladi?", "options": ["os", "ot", "osh"], "answer": 1},
-    {"type": "choice", "prompt": "옷이 qanday oʻqiladi?", "options": ["o-si", "ot-i", "o-i"], "answer": 0, "why": "ㅅ dan keyin ㅇ keldi, shuning uchun ㅅ keyingi boʻgʻinga oʻtadi."},
+    {"type": "choice", "prompt": "옷이 qanday oʻqiladi?", "options": ["o-si", "ot-i", "o-i"], "answer": 0, "why": "ㅅ dan keyin ㅇ keldi, shuning uchun ㅅ keyingi boʻgʻinga oʻtadi. 시 “shi”ga yaqin eshitiladi."},
     {"type": "choice", "prompt": "꽃", "options": ["gul", "kiyim", "togʻ"], "answer": 0},
     {"type": "choice", "prompt": "“rahmat” koreyschada qanday boʻladi?", "options": ["안녕하세요", "감사합니다", "어머니"], "answer": 1}
   ]

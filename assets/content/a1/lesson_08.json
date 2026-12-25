@@ -1,0 +1,92 @@
+{
+  "id": "a1-08",
+  "level": "1A",
+  "number": 8,
+  "title": "Bu qancha turadi?",
+  "titleKo": "얼마예요?",
+  "goal": "Narx soʻraysiz, sanab olasiz va biror narsa soʻraysiz.",
+  "words": [
+    {"id": "il1", "ko": "일", "uz": "bir", "homograph": "2"},
+    {"id": "i2", "ko": "이", "uz": "ikki", "homograph": "9"},
+    {"id": "sam", "ko": "삼", "uz": "uch", "homograph": "3"},
+    {"id": "sa4", "ko": "사", "uz": "toʻrt", "homograph": "8"},
+    {"id": "o5", "ko": "오", "uz": "besh", "homograph": "3"},
+    {"id": "yuk", "ko": "육", "uz": "olti", "homograph": "1"},
+    {"id": "chil", "ko": "칠", "uz": "yetti", "homograph": "1"},
+    {"id": "pal", "ko": "팔", "uz": "sakkiz", "homograph": "2"},
+    {"id": "gu", "ko": "구", "uz": "toʻqqiz", "homograph": "3"},
+    {"id": "sip", "ko": "십", "uz": "oʻn", "homograph": "1"},
+    {"id": "baek", "ko": "백", "uz": "yuz (100)", "homograph": "1"},
+    {"id": "cheon", "ko": "천", "uz": "ming", "homograph": "1"},
+    {"id": "man", "ko": "만", "uz": "oʻn ming", "homograph": "1"},
+    {"id": "won", "ko": "원", "uz": "von (Koreya puli)", "homograph": "1"},
+    {"id": "eolma", "ko": "얼마", "uz": "qancha"},
+    {"id": "sagwa", "ko": "사과", "uz": "olma", "homograph": "1"}
+  ],
+  "grammar": [
+    {
+      "id": "sino",
+      "title": "Ikkinchi sanoq: 일, 이, 삼",
+      "body": "Koreyschada ikki xil sanoq bor. Soat va dona 하나, 둘 bilan, pul, sana, telefon raqami va daqiqa 일, 이 bilan aytiladi. Katta sonlar oʻzbekchadagidek tuziladi: 삼백 — uch yuz, 오천 — besh ming.",
+      "examples": [
+        {"id": "ex1", "ko": "사과는 {삼천|counter} 원이에요.", "uz": "Olma {uch ming|counter} von."},
+        {"id": "ex2", "ko": "커피는 {사천오백|counter} 원이에요.", "uz": "Qahva {toʻrt ming besh yuz|counter} von."}
+      ],
+      "trap": "Oʻn ming — alohida soʻz: 만. Shuning uchun 10 000 — 만 (십천 emas), 20 000 — 이만 (이십천 emas). 100, 1 000 va 10 000 oldida odatda “bir” aytilmaydi: 백, 천, 만."
+    },
+    {
+      "id": "count",
+      "title": "개  ↔  ta",
+      "body": "Buyumlarni sanaganda sondan keyin 개 keladi va alohida yoziladi. U “-ta”ga oʻxshaydi, lekin odam va hayvonlar 개 bilan sanalmaydi. Bu yerda birinchi sanoqning qisqa shakli ishlatiladi: 한 개, 두 개, 세 개, 네 개.",
+      "examples": [
+        {"id": "ex3", "ko": "사과 두 {개|counter} 있어요.", "uz": "Ikki{ta|counter} olma bor."},
+        {"id": "ex4", "ko": "가방이 몇 {개|counter} 있어요?", "uz": "Nech{ta|counter} sumka bor?"}
+      ],
+      "trap": "Tartibga qarang: oʻzbekchada avval son, keyin narsa — “ikkita olma”. Koreyschada odatda avval narsa, keyin son: 사과 두 개."
+    },
+    {
+      "id": "give",
+      "title": "주세요  ↔  bering",
+      "body": "Biror narsa soʻraganda narsaning nomidan keyin 주세요 deyiladi.",
+      "examples": [
+        {"id": "ex5", "ko": "물 {주세요|request}.", "uz": "Suv {bering|request}."},
+        {"id": "ex6", "ko": "이거 세 개 {주세요|request}.", "uz": "Bundan uchta {bering|request}."}
+      ],
+      "trap": "Narsadan keyin 을/를 qoʻyish ham mumkin: 물을 주세요. Doʻkon va kafeda koʻpincha usiz aytiladi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Malika bozorda olma sotib olmoqda.",
+    "lines": [
+      {"who": "말리카", "ko": "안녕하세요? 사과 얼마예요?", "uz": "Assalomu alaykum! Olma qancha turadi?"},
+      {"who": "상인", "ko": "한 {개|counter}에 {천|counter} 원이에요.", "uz": "Bit{ta|counter}si {ming|counter} von."},
+      {"who": "말리카", "ko": "다섯 {개|counter} {주세요|request}.", "uz": "Besh{ta|counter} {bering|request}."},
+      {"who": "상인", "ko": "네, {오천|counter} 원이에요.", "uz": "Xoʻp, {besh ming|counter} von."},
+      {"who": "말리카", "ko": "여기 있어요.", "uz": "Mana, oling."},
+      {"who": "상인", "ko": "감사합니다.", "uz": "Rahmat."}
+    ],
+    "note": "상인 — sotuvchi. 한 개에 — “bittasi uchun”. 여기 있어요 soʻzma-soʻz “bu yerda bor”, narsa yoki pul uzatganda aytiladi."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "삼천", "options": ["3 000", "30 000", "300"], "answer": 0},
+    {"type": "choice", "prompt": "20 000 von qanday aytiladi?", "options": ["이십천 원", "이만 원", "이천 원"], "answer": 1, "why": "만 — oʻn ming, demak, ikkita oʻn ming."},
+    {"type": "choice", "prompt": "오백", "options": ["150", "5 000", "500"], "answer": 2},
+    {"type": "cloze", "ko": "사과 {세|counter} 개 주세요.", "uz": "Uchta olma bering.", "options": ["삼", "세"], "why": "Donani birinchi sanoq bilan aytamiz: 셋 — 세 개."},
+    {"type": "cloze", "ko": "이거는 {만|counter} 원이에요.", "uz": "Bu oʻn ming von.", "options": ["만", "십천"], "why": "Oʻn ming — 만."},
+    {"type": "order", "uz": "Ikkita non bering.", "tiles": ["빵", "두", "개", "주세요"], "extra": ["이"], "why": "Avval narsa, keyin son."},
+    {"type": "order", "uz": "Bu qancha turadi?", "tiles": ["이거", "얼마예요?"], "extra": ["몇"]},
+    {"type": "choice", "prompt": "Sotuvchiga pul uzatyapsiz. Nima deysiz?", "options": ["얼마예요?", "여기 있어요.", "어디에 있어요?"], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "사과 두 {개|counter} 있어요.", "uz": "Ikkita olma bor."},
+      {"id": "c2", "ko": "이거는 {삼천|counter} 원이에요.", "uz": "Bu uch ming von."},
+      {"id": "c3", "ko": "커피는 {오천|counter} 원이에요.", "uz": "Qahva besh ming von."},
+      {"id": "c4", "ko": "물 {주세요|request}.", "uz": "Suv bering."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "얼마예요?", "uz": "Qancha turadi?"},
+      {"id": "s2", "ko": "사과 다섯 개 주세요.", "uz": "Beshta olma bering."}
+    ]
+  }
+}

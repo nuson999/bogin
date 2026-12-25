@@ -1,0 +1,89 @@
+{
+  "id": "a1-11",
+  "level": "1A",
+  "number": 11,
+  "title": "Koreyaga borgim keladi",
+  "titleKo": "한국에 가고 싶어요",
+  "goal": "Istak va rejalaringizni, biror joyga nima uchun borishingizni aytasiz.",
+  "words": [
+    {"id": "naeil", "ko": "내일", "uz": "ertaga"},
+    {"id": "naenyeon", "ko": "내년", "uz": "keyingi yil"},
+    {"id": "yeohaeng", "ko": "여행", "uz": "sayohat"},
+    {"id": "yuhak", "ko": "유학", "uz": "chet elda oʻqish"},
+    {"id": "daehakgyo", "ko": "대학교", "uz": "universitet"},
+    {"id": "banghak", "ko": "방학", "uz": "taʼtil"},
+    {"id": "siheom", "ko": "시험", "uz": "imtihon", "homograph": "1"},
+    {"id": "bihaenggi", "ko": "비행기", "uz": "samolyot"},
+    {"id": "tada", "ko": "타다", "uz": "minmoq, transportga chiqmoq", "homograph": "2", "note": "버스를 타요 — avtobusga chiqaman."},
+    {"id": "wae", "ko": "왜", "uz": "nega"},
+    {"id": "kkok", "ko": "꼭", "uz": "albatta", "homograph": "2"},
+    {"id": "doeda", "ko": "되다", "uz": "boʻlmoq", "homograph": "1", "note": "의사가 되다 — shifokor boʻlmoq. Oldidan 이/가 keladi."}
+  ],
+  "grammar": [
+    {
+      "id": "want",
+      "title": "고 싶어요  ↔  -gim keladi",
+      "body": "Istakni bildirish uchun feʼl negiziga 고 싶어요 qoʻshiladi. Negiz oʻzgarmaydi: 가다 — 가고 싶어요, 먹다 — 먹고 싶어요.",
+      "examples": [
+        {"id": "ex1", "ko": "한국에 가{고 싶어요|wish}.", "uz": "Koreyaga bor{gim keladi|wish}."},
+        {"id": "ex2", "ko": "뭐 먹{고 싶어요|wish}?", "uz": "Nima ye{gingiz keladi|wish}?"}
+      ],
+      "trap": "Bu shakl bilan oʻz istagingizni aytasiz yoki suhbatdoshingiznikini soʻraysiz. Uchinchi odam haqida boshqa shakl kerak, uni keyinroq oʻrganamiz."
+    },
+    {
+      "id": "future",
+      "title": "(으)ㄹ 거예요  ↔  -aman, -moqchiman",
+      "body": "Reja yoki kelajakni bildiradi. Negiz unli bilan tugasa, tagiga ㄹ qoʻshiladi: 가다 — 갈 거예요. Undosh bilan tugasa, 을 qoʻshiladi: 먹다 — 먹을 거예요. Negiz ㄹ bilan tugasa, faqat 거예요 qoʻshiladi: 놀다 — 놀 거예요.",
+      "examples": [
+        {"id": "ex3", "ko": "내일 친구를 {만날 거예요|tense}.", "uz": "Ertaga doʻstim bilan uchrash{aman|tense}."},
+        {"id": "ex4", "ko": "저는 책을 읽{을 거예요|tense}.", "uz": "Men kitob oʻqi{moqchiman|tense}."}
+      ],
+      "trap": "Oʻzbekchada “boraman” hozirgi odatni ham, kelajakni ham bildiradi. Koreyschada reja haqida koʻproq 갈 거예요 deyiladi. Aytilishi: 갈 거예요 — [갈 꺼예요], lekin 거예요 deb yoziladi."
+    },
+    {
+      "id": "purpose",
+      "title": "(으)러 가요  ↔  -gani boraman",
+      "body": "Biror joyga nima qilgani borishni bildiradi. Unlidan yoki ㄹ dan keyin — 러, boshqa undoshdan keyin — 으러: 놀다 — 놀러 가요. Undan keyin faqat 가다, 오다 kabi harakat feʼllari keladi.",
+      "examples": [
+        {"id": "ex5", "ko": "한국에 공부하{러|wish} 가요.", "uz": "Koreyaga oʻqi{gani|wish} boraman."},
+        {"id": "ex6", "ko": "밥을 먹{으러|wish} 가요.", "uz": "Ovqat ye{gani|wish} boraman."}
+      ],
+      "trap": "Tartib oʻzbekchadagidek: avval maqsad, keyin harakat. Boshqa feʼllar bilan, masalan “oʻqigani pul yigʻaman” deganda, bu shakl ishlatilmaydi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Minjun Malikaning rejalari haqida soʻramoqda.",
+    "lines": [
+      {"who": "민준", "ko": "말리카 씨, 방학에 뭐 {할 거예요|tense}?", "uz": "Malika, taʼtilda nima qil{asiz|tense}?"},
+      {"who": "말리카", "ko": "한국에 {갈 거예요|tense}.", "uz": "Koreyaga bor{aman|tense}."},
+      {"who": "민준", "ko": "왜 한국에 가요? 여행하{러|wish} 가요?", "uz": "Nega Koreyaga borasiz? Sayohat qil{gani|wish}mi?"},
+      {"who": "말리카", "ko": "아니요, 한국어를 배우{러|wish} 가요. 내년에 한국 대학교에서 공부하{고 싶어요|wish}.", "uz": "Yoʻq, koreys tilini oʻrgan{gani|wish}. Keyingi yil Koreyadagi universitetda oʻqi{gim keladi|wish}."},
+      {"who": "민준", "ko": "그럼 시험이 있어요?", "uz": "Unda imtihon bormi?"},
+      {"who": "말리카", "ko": "네, 그래서 매일 공부해요.", "uz": "Ha, shuning uchun har kuni dars qilaman."}
+    ],
+    "note": "그래서 — “shuning uchun”. 방학에, 내년에 — vaqtga 에 qoʻshiladi, 내일 ga esa qoʻshilmaydi."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“ertaga” koreyschada qanday boʻladi?", "options": ["내일", "어제", "내년"], "answer": 0},
+    {"type": "choice", "prompt": "비행기", "options": ["imtihon", "taʼtil", "samolyot"], "answer": 2},
+    {"type": "cloze", "ko": "한국에 가{고 싶어요|wish}.", "uz": "Koreyaga borgim keladi.", "options": ["고 싶어요", "러 가요"], "why": "“-gim keladi” — 고 싶어요."},
+    {"type": "cloze", "ko": "내일 밥을 먹{을 거예요|tense}.", "uz": "Ertaga ovqat yeyman.", "options": ["ㄹ 거예요", "을 거예요"], "why": "먹 undosh bilan tugaydi, shuning uchun 을 거예요."},
+    {"type": "cloze", "ko": "친구를 만나{러|wish} 가요.", "uz": "Doʻstim bilan uchrashgani boraman.", "options": ["러", "으러"], "why": "만나 unli bilan tugaydi, shuning uchun 러."},
+    {"type": "order", "uz": "Ertaga dam olaman.", "tiles": ["내일", "쉴", "거예요"], "extra": ["쉬러"], "why": "쉬 unli bilan tugaydi: 쉬 + ㄹ = 쉴."},
+    {"type": "order", "uz": "Koreyaga oʻqigani boraman.", "tiles": ["한국에", "공부하러", "가요"], "extra": ["공부하고"], "also": ["공부하러 한국에 가요"]},
+    {"type": "choice", "prompt": "“Shifokor boʻlgim keladi” qanday boʻladi?", "options": ["의사를 되고 싶어요.", "의사가 되고 싶어요.", "의사가 있고 싶어요."], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "한국에 가{고 싶어요|wish}.", "uz": "Koreyaga borgim keladi."},
+      {"id": "c2", "ko": "내일 친구를 {만날 거예요|tense}.", "uz": "Ertaga doʻstim bilan uchrashaman. (reja, 만나다)"},
+      {"id": "c3", "ko": "저는 책을 읽{을 거예요|tense}.", "uz": "Men kitob oʻqimoqchiman. (읽다)"},
+      {"id": "c4", "ko": "한국에 공부하{러|wish} 가요.", "uz": "Koreyaga oʻqigani boraman."},
+      {"id": "c5", "ko": "밥을 먹{으러|wish} 가요.", "uz": "Ovqat yegani boraman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "뭐 먹고 싶어요?", "uz": "Nima yegingiz keladi?"},
+      {"id": "s2", "ko": "방학에 뭐 할 거예요?", "uz": "Taʼtilda nima qilasiz?"}
+    ]
+  }
+}

@@ -6,12 +6,14 @@ Text there is CC BY-SA 2.0 KR, so the output stays in its own file
     python tool/fetch_ru.py            # only words that are missing
 
 Read the printed glosses: for a homograph the first entry can be the wrong word.
-Then set "homograph": "3" (the dictionary's entry number) on that lesson word.
+Then set "homograph": "3" (the dictionary's entry number) on that lesson word, and
+"lemma": "있다" when the lesson shows another form than the dictionary.
 """
 import concurrent.futures as cf
 import html
 import json
 import re
+import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -30,8 +32,14 @@ def lines(page: str) -> list[str]:
 def lookup(word: str, homograph: str | None = None) -> str | None:
     req = urllib.request.Request(URL + urllib.parse.quote(word),
                                  headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        rows = lines(r.read().decode("utf-8"))
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=12) as r:
+                rows = lines(r.read().decode("utf-8"))
+            break
+        except OSError:
+            if attempt == 2:
+                raise
     for i, row in enumerate(rows):
         # An entry is the exact headword, then its number and part of speech.
         head = rows[i + 1:i + 6]
@@ -49,21 +57,29 @@ def lookup(word: str, homograph: str | None = None) -> str | None:
 
 
 def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")
     old = json.loads(OUT.read_text("utf-8")) if OUT.exists() else {"glosses": {}}
     words = []
     for f in sorted((ROOT / "assets/content").glob("*/lesson_*.json")):
-        words += [(w["ko"], w.get("homograph"))
+        words += [(w["ko"], (w.get("lemma", w["ko"]), w.get("homograph")))
                   for w in json.loads(f.read_text("utf-8"))["words"]]
-    todo = {w: h for w, h in words if w not in old["glosses"]}
-    with cf.ThreadPoolExecutor(4) as pool:
-        found = dict(zip(todo, pool.map(lookup, todo, todo.values())))
-    for w, g in found.items():
-        print(f"{w}: {g or 'NOT FOUND'}")
-    old["glosses"].update({w: g for w, g in found.items() if g})
+    todo = {w: q for w, q in words if w not in old["glosses"]}
     old["source"] = ("국립국어원 한국어-러시아어 학습사전 (한국어기초사전), "
                      "https://krdict.korean.go.kr")
     old["license"] = "CC BY-SA 2.0 KR"
-    OUT.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    with cf.ThreadPoolExecutor(4) as pool:
+        jobs = {pool.submit(lookup, *q): w for w, q in todo.items()}
+        # Saved as they come, so an interrupted run loses nothing.
+        for job in cf.as_completed(jobs):
+            w = jobs[job]
+            if job.exception():
+                print(f"{w}: no answer from the dictionary, run again", flush=True)
+                continue
+            print(f"{w}: {job.result() or 'NOT FOUND'}", flush=True)
+            if job.result():
+                old["glosses"][w] = job.result()
+                OUT.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n",
+                               "utf-8", newline="\n")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,89 @@
+{
+  "id": "a1-12",
+  "level": "1A",
+  "number": 12,
+  "title": "Metroda boraylikmi?",
+  "titleKo": "지하철로 갈까요?",
+  "goal": "Yoʻl koʻrsatasiz, transportni aytasiz va birga borishni taklif qilasiz.",
+  "words": [
+    {"id": "jihacheol", "ko": "지하철", "uz": "metro"},
+    {"id": "beoseu", "ko": "버스", "uz": "avtobus"},
+    {"id": "taeksi", "ko": "택시", "uz": "taksi"},
+    {"id": "yeok", "ko": "역", "uz": "bekat (metro, poyezd)", "homograph": "2"},
+    {"id": "oreunjjok", "ko": "오른쪽", "uz": "oʻng tomon"},
+    {"id": "oenjjok", "ko": "왼쪽", "uz": "chap tomon"},
+    {"id": "ap", "ko": "앞", "uz": "old, oldi", "note": "학교 앞 — maktab oldi."},
+    {"id": "yeop", "ko": "옆", "uz": "yon, yoni", "note": "은행 옆 — bank yoni."},
+    {"id": "naerida", "ko": "내리다", "uz": "tushmoq (transportdan)"},
+    {"id": "ttokbaro", "ko": "똑바로", "uz": "toʻgʻriga, burilmasdan"},
+    {"id": "gakkapda", "ko": "가깝다", "uz": "yaqin boʻlmoq", "note": "가까워요 — yaqin."},
+    {"id": "meolda", "ko": "멀다", "uz": "uzoq boʻlmoq"}
+  ],
+  "grammar": [
+    {
+      "id": "please",
+      "title": "(으)세요  ↔  -ing",
+      "body": "Muloyim iltimos yoki maslahat. Negizga unlidan keyin — 세요, undoshdan keyin — 으세요 qoʻshiladi. Negiz ㄹ bilan tugasa, ㄹ tushadi: 놀다 — 노세요. 먹다 oʻrniga odatda 드세요 deyiladi. Oʻzbekchadagi “-ing” kabi hurmat bildiradi.",
+      "examples": [
+        {"id": "ex1", "ko": "서울역에서 내리{세요|request}.", "uz": "Seul bekatida tush{ing|request}."},
+        {"id": "ex2", "ko": "이 책을 읽{으세요|request}.", "uz": "Bu kitobni oʻqi{ng|request}."}
+      ],
+      "trap": "Oʻzingiz haqingizda 세요 ishlatilmaydi, chunki u hurmat bildiradi. “Oling” deb taklif qilganda, 주세요 emas: u “menga bering” degani."
+    },
+    {
+      "id": "by",
+      "title": "(으)로  ↔  -da (transport), -ga (tomon)",
+      "body": "Nima bilan borishni va qaysi tomonga yurishni bildiradi. Unlidan yoki ㄹ dan keyin — 로, boshqa undoshdan keyin — 으로.",
+      "examples": [
+        {"id": "ex3", "ko": "버스{로|place} 가요.", "uz": "Avtobus{da|place} boraman."},
+        {"id": "ex4", "ko": "오른쪽{으로|place} 가세요.", "uz": "Oʻng tomon{ga|place} yuring."}
+      ],
+      "trap": "“Metroda” deganda 지하철에서 emas, 지하철로: metro bu yerda joy emas, vosita. 타다 bilan esa 을/를 keladi: 지하철을 타요."
+    },
+    {
+      "id": "shall",
+      "title": "(으)ㄹ까요?  ↔  -aylikmi?",
+      "body": "Birga biror ish qilishni taklif qilasiz. Unli bilan tugagan negizga ㄹ까요, undosh bilan tugaganiga 을까요 qoʻshiladi. Negiz ㄹ bilan tugasa, faqat 까요 qoʻshiladi: 놀다 — 놀까요?",
+      "examples": [
+        {"id": "ex5", "ko": "같이 {갈까요|request}?", "uz": "Birga bor{aylikmi|request}?"},
+        {"id": "ex6", "ko": "여기에서 밥을 먹{을까요|request}?", "uz": "Shu yerda ovqat ye{ylikmi|request}?"}
+      ],
+      "trap": "Rozi boʻlsangiz, 네, 좋아요 deng. 갈까요 — savol, shuning uchun ohang koʻtariladi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Malika va Minjun kinoga bormoqchi.",
+    "lines": [
+      {"who": "말리카", "ko": "민준 씨, 내일 같이 영화를 {볼까요|request}?", "uz": "Minjun, ertaga birga kino koʻr{aylikmi|request}?"},
+      {"who": "민준", "ko": "네, 좋아요. 어디에서 {만날까요|request}?", "uz": "Ha, yaxshi. Qayerda uchrash{aylik|request}?"},
+      {"who": "말리카", "ko": "서울역 앞에서 만나요. 지하철{로|place} 오{세요|request}.", "uz": "Seul bekati oldida uchrashamiz. Metro{da|place} kel{ing|request}."},
+      {"who": "민준", "ko": "영화관은 역에서 멀어요?", "uz": "Kinoteatr bekatdan uzoqmi?"},
+      {"who": "말리카", "ko": "아니요, 가까워요. 똑바로 가{세요|request}. 그리고 왼쪽{으로|place} 가{세요|request}.", "uz": "Yoʻq, yaqin. Toʻgʻriga yur{ing|request}. Keyin chap tomon{ga|place} yur{ing|request}."},
+      {"who": "민준", "ko": "네, 내일 만나요!", "uz": "Xoʻp, ertaga koʻrishguncha!"}
+    ],
+    "note": "만나요 bu yerda “uchrashamiz” degan kelishuvni bildiradi. 아요/어요 shakli birga qilinadigan ishga ham toʻgʻri keladi. 영화관 — kinoteatr."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“chap tomon” koreyschada qanday boʻladi?", "options": ["오른쪽", "왼쪽", "옆"], "answer": 1},
+    {"type": "choice", "prompt": "내리다", "options": ["tushmoq", "chiqmoq", "yurmoq"], "answer": 0},
+    {"type": "cloze", "ko": "지하철{로|place} 가요.", "uz": "Metroda boraman.", "options": ["로", "으로"], "why": "지하철 ㄹ bilan tugaydi, shuning uchun 로."},
+    {"type": "cloze", "ko": "왼쪽{으로|place} 가세요.", "uz": "Chap tomonga yuring.", "options": ["로", "으로"], "why": "왼쪽 ㄱ bilan tugaydi, shuning uchun 으로."},
+    {"type": "cloze", "ko": "이 책을 읽{으세요|request}.", "uz": "Bu kitobni oʻqing.", "options": ["세요", "으세요"], "why": "읽 undosh bilan tugaydi, shuning uchun 으세요."},
+    {"type": "order", "uz": "Birga boraylikmi?", "tiles": ["같이", "갈까요?"], "extra": ["가세요"]},
+    {"type": "order", "uz": "Bank yonida tushing.", "tiles": ["은행", "옆에서", "내리세요"], "extra": ["옆으로"]},
+    {"type": "choice", "prompt": "Doʻstingiz “같이 밥을 먹을까요?” dedi. Rozisiz. Nima deysiz?", "options": ["네, 좋아요.", "네, 여기 있어요.", "아니요, 밥이에요."], "answer": 0}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "서울역에서 내리{세요|request}.", "uz": "Seul bekatida tushing."},
+      {"id": "c2", "ko": "이 책을 읽{으세요|request}.", "uz": "Bu kitobni oʻqing."},
+      {"id": "c3", "ko": "버스{로|place} 가요.", "uz": "Avtobusda boraman."},
+      {"id": "c4", "ko": "오른쪽{으로|place} 가세요.", "uz": "Oʻng tomonga yuring."},
+      {"id": "c5", "ko": "같이 {갈까요|request}?", "uz": "Birga boraylikmi? (가다)"}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "어디에서 만날까요?", "uz": "Qayerda uchrashaylik?"},
+      {"id": "s2", "ko": "똑바로 가세요.", "uz": "Toʻgʻriga yuring."}
+    ]
+  }
+}

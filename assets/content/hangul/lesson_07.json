@@ -11,7 +11,7 @@
       "body": "ㅗ yoki ㅜ boshqa unli bilan birlashsa, boshida “v”ga oʻxshash tovush chiqadi. “Qovun” soʻzidagi “v” kabi: lablar yumaloqlanadi, tish labga tegmaydi.",
       "letters": [
         {"id": "wa", "ko": "ㅘ", "say": "와", "read": "wa", "uz": "ㅗ + ㅏ, bitta boʻgʻin qilib aytiladi."},
-        {"id": "wo", "ko": "ㅝ", "say": "워", "read": "wo", "uz": "ㅜ + ㅓ, bitta boʻgʻin qilib aytiladi."},
+        {"id": "wo", "ko": "ㅝ", "say": "워", "read": "wo", "uz": "ㅜ + ㅓ, bitta boʻgʻin qilib aytiladi. Lotincha “wo” deb yozilsa ham, oxirida ㅓ eshitiladi."},
         {"id": "wi", "ko": "ㅟ", "say": "위", "read": "wi", "uz": "ㅜ + ㅣ, bitta boʻgʻin qilib aytiladi."}
       ]
     },
@@ -25,7 +25,7 @@
         {"id": "ui", "ko": "ㅢ", "say": "의", "read": "ui", "uz": "ㅡ dan ㅣ ga tez oʻtiladi. Soʻz boshida boʻlmasa, koʻpincha “i” deb oʻqiladi."}
       ],
       "practice": {"과": "gwa", "화": "hwa", "뭐": "mwo", "줘": "jwo", "쥐": "jwi", "뒤": "dwi", "돼": "dwae", "회": "hoe"},
-      "trap": "ㅚ ni “oi” deb oʻqimang: u bitta tovush, “ve”ga yaqin."
+      "trap": "ㅚ ni “oʻ-i” deb ikkiga boʻlib oʻqimang: u bitta boʻgʻin, “ve”ga yaqin."
     }
   ],
   "words": [
@@ -34,7 +34,7 @@
     {"id": "gwi", "ko": "귀", "uz": "quloq", "read": "gwi"},
     {"id": "dwaeji", "ko": "돼지", "uz": "choʻchqa", "read": "dwae-ji"},
     {"id": "gawi", "ko": "가위", "uz": "qaychi", "read": "ga-wi"},
-    {"id": "syawo", "ko": "샤워", "uz": "dush qabul qilish", "read": "sya-wo"}
+    {"id": "syawo", "ko": "샤워", "uz": "dush qabul qilish", "read": "sya-wo", "note": "샤 “sha”ga yaqin oʻqiladi."}
   ],
   "exercises": [
     {"type": "listen", "ko": "와", "options": ["와", "워", "위"]},

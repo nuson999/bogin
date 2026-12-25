@@ -14,7 +14,7 @@
       "title": "ㅏ ㅓ ㅣ — undoshning oʻng tomonida",
       "body": "Tik chiziqli unlilar undoshning oʻng tomoniga yoziladi.",
       "letters": [
-        {"id": "a", "ko": "ㅏ", "say": "아", "read": "a", "uz": "“Qalam” soʻzidagi “a” kabi. Ogʻiz keng ochiladi."},
+        {"id": "a", "ko": "ㅏ", "say": "아", "read": "a", "uz": "“Qalam” soʻzidagi birinchi “a” kabi. Ogʻiz keng ochiladi."},
         {"id": "eo", "ko": "ㅓ", "say": "어", "read": "eo", "uz": "“Ona” soʻzidagi “o”ga yaqin, lekin lablar yumaloqlanmaydi."},
         {"id": "i", "ko": "ㅣ", "say": "이", "read": "i", "uz": "“Kiyim” soʻzidagi “i” kabi, aniq aytiladi."}
       ]
@@ -27,7 +27,7 @@
         {"id": "u", "ko": "ㅜ", "say": "우", "read": "u", "uz": "“Uzoq” soʻzidagi “u” kabi."},
         {"id": "eu", "ko": "ㅡ", "say": "으", "read": "eu", "uz": "“Qiz” soʻzidagi qisqa “i”ga, ruscha “ы”ga yaqin. Lablar ikki yonga tortiladi."}
       ],
-      "trap": "Lablarga qarang. ㅗ va ㅜ da lablar yumaloq, ㅓ va ㅡ da esa yumaloq emas. Lotincha “eo” va “eu” ikkita tovush emas, bitta tovushning belgisi."
+      "trap": "Lablarga qarang. ㅗ va ㅜ da lablar yumaloq, ㅓ va ㅡ da esa yumaloq emas. Lotincha “eo” va “eu” ikkita tovush emas, bitta tovushning belgisi. Lotincha “o” esa bu kursda ㅗ ni, yaʼni oʻzbekcha “oʻ”ni bildiradi, “ona”dagi “o”ni emas."
     }
   ],
   "words": [
@@ -39,7 +39,7 @@
     {"type": "listen", "ko": "우", "options": ["우", "으", "오"]},
     {"type": "listen", "ko": "어", "options": ["오", "아", "어"]},
     {"type": "listen", "ko": "으", "options": ["으", "우", "이"]},
-    {"type": "choice", "prompt": "Qaysi biri “o” deb oʻqiladi?", "options": ["아", "오", "우"], "answer": 1},
+    {"type": "choice", "prompt": "Qaysi biri “oʻ” deb oʻqiladi?", "options": ["아", "오", "우"], "answer": 1},
     {"type": "choice", "prompt": "Qaysi unlida lablar yumaloqlanadi?", "options": ["ㅡ", "ㅓ", "ㅜ"], "answer": 2},
     {"type": "choice", "prompt": "오이", "options": ["bola", "non", "bodring"], "answer": 2}
   ]

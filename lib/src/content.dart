@@ -171,12 +171,16 @@ class OrderExercise extends Exercise {
     : uz = j['uz'] as String,
       tiles = _strings(j['tiles']),
       extra = _strings(j['extra'] ?? const <String>[]),
+      also = _strings(j['also'] ?? const <String>[]),
       super(j['why'] as String?);
   final String uz;
 
   /// The answer, in order.
   final List<String> tiles;
   final List<String> extra;
+
+  /// Other word orders that are just as right.
+  final List<String> also;
 }
 
 /// Hear it, then pick what was said.
@@ -226,7 +230,8 @@ class Lesson {
       ),
       dialogueNote = (j['dialogue'] as Map?)?['note'] as String?,
       exercises = _list(j['exercises'], Exercise.fromJson),
-      _cards = (j['cards'] ?? const <String, dynamic>{}) as Map<String, dynamic>;
+      _cards =
+          (j['cards'] ?? const <String, dynamic>{}) as Map<String, dynamic>;
 
   final String id;
   final String level;

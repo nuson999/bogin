@@ -1,0 +1,89 @@
+{
+  "id": "a1-06",
+  "level": "1A",
+  "number": 6,
+  "title": "Kutubxonada dars qilaman",
+  "titleKo": "도서관에서 공부해요",
+  "goal": "Ish qayerda va kim bilan bajarilishini aytasiz.",
+  "words": [
+    {"id": "doseogwan", "ko": "도서관", "uz": "kutubxona"},
+    {"id": "sikdang", "ko": "식당", "uz": "oshxona, restoran", "note": "Ovqatlanish joyi. Uydagi oshxona esa — 부엌."},
+    {"id": "gongwon", "ko": "공원", "uz": "park, bogʻ", "homograph": "1"},
+    {"id": "hoesa", "ko": "회사", "uz": "kompaniya, ishxona"},
+    {"id": "byeongwon", "ko": "병원", "uz": "shifoxona"},
+    {"id": "seoul", "ko": "서울", "uz": "Seul"},
+    {"id": "tashkent", "ko": "타슈켄트", "uz": "Toshkent"},
+    {"id": "salda", "ko": "살다", "uz": "yashamoq"},
+    {"id": "undong", "ko": "운동하다", "uz": "sport bilan shugʻullanmoq"},
+    {"id": "swida", "ko": "쉬다", "uz": "dam olmoq", "note": "쉬어요 — bu yerda unlilar birlashmaydi."},
+    {"id": "gachi", "ko": "같이", "uz": "birga", "note": "[가치] deb oʻqiladi."},
+    {"id": "yeogi", "ko": "여기", "uz": "bu yer"}
+  ],
+  "grammar": [
+    {
+      "id": "at",
+      "title": "에서  ↔  -da (ish-harakat joyi)",
+      "body": "Bir joyda biror ish qilinsa, joyga 에서 qoʻshiladi. Undosh yoki unlidan keyin oʻzgarmaydi.",
+      "examples": [
+        {"id": "ex1", "ko": "도서관{에서|place} 공부해요.", "uz": "Kutubxona{da|place} dars qilaman."},
+        {"id": "ex2", "ko": "공원{에서|place} 운동해요.", "uz": "Park{da|place} sport bilan shugʻullanaman."}
+      ],
+      "trap": "Oʻzbekchada ikkalasi ham “-da”, koreyschada esa ikki xil. Bor yoki yoʻqligi aytilsa — 에: 집에 있어요. Ish qilinsa — 에서: 집에서 쉬어요."
+    },
+    {
+      "id": "from",
+      "title": "에서  ↔  -dan",
+      "body": "에서 harakat qayerdan boshlanganini ham bildiradi: “-dan”.",
+      "examples": [
+        {"id": "ex3", "ko": "학교{에서|place} 집{에|place} 가요.", "uz": "Maktab{dan|place} uy{ga|place} boraman."},
+        {"id": "ex4", "ko": "민준 씨는 서울{에서|place} 와요.", "uz": "Minjun Seul{dan|place} keladi."}
+      ],
+      "trap": "에서 “-da”mi yoki “-dan”mi, feʼldan bilinadi: 가요/와요 bilan odatda “-dan”, boshqa ishlar bilan “-da”."
+    },
+    {
+      "id": "with",
+      "title": "하고  ↔  bilan, va",
+      "body": "하고 otga qoʻshilib yoziladi. Ikki otni bogʻlasa — “va”: 빵하고 커피. Kim bilan birga ish qilinishini aytsa — “bilan”: 친구하고 공부해요.",
+      "examples": [
+        {"id": "ex5", "ko": "친구{하고|join} 같이 공부해요.", "uz": "Doʻstim {bilan|join} birga dars qilaman."},
+        {"id": "ex6", "ko": "빵{하고|join} 커피를 사요.", "uz": "Non {va|join} qahva sotib olaman."}
+      ],
+      "trap": "하고 shaklan 하다 (qilmoq) feʼliga oʻxshaydi, lekin bu yerda “qilib” degani emas. Avvalgi otga qoʻshib yoziladi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Malika va Minjun qayerda dars qilishlari haqida gaplashmoqda.",
+    "lines": [
+      {"who": "민준", "ko": "말리카 씨는 어디{에서|place} 공부해요?", "uz": "Malika, siz qayer{da|place} dars qilasiz?"},
+      {"who": "말리카", "ko": "도서관{에서|place} 공부해요. 민준 씨는요?", "uz": "Kutubxona{da|place} dars qilaman. Siz-chi, Minjun?"},
+      {"who": "민준", "ko": "저는 집{에서|place} 공부해요. 오늘도 도서관{에|place} 가요?", "uz": "Men uy{da|place} dars qilaman. Bugun ham kutubxona{ga|place} borasizmi?"},
+      {"who": "말리카", "ko": "아니요, 오늘은 친구{하고|join} 공원{에|place} 가요.", "uz": "Yoʻq, bugun doʻstim {bilan|join} park{ka|place} boraman."},
+      {"who": "민준", "ko": "공원{에서|place} 뭐 해요?", "uz": "Park{da|place} nima qilasiz?"},
+      {"who": "말리카", "ko": "같이 운동해요.", "uz": "Birga sport bilan shugʻullanamiz."}
+    ],
+    "note": "은요? / 는요? — oʻzbekchadagi “-chi?”: 민준 씨는요? — Siz-chi, Minjun?"
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“dam olmoq” koreyschada qanday boʻladi?", "options": ["살다", "쉬다", "사다"], "answer": 1},
+    {"type": "choice", "prompt": "병원", "options": ["shifoxona", "kutubxona", "park"], "answer": 0},
+    {"type": "cloze", "ko": "집{에서|place} 쉬어요.", "uz": "Uyda dam olaman.", "options": ["에", "에서"], "why": "Dam olish — ish-harakat, shuning uchun 에서."},
+    {"type": "cloze", "ko": "집{에|place} 있어요.", "uz": "Uydaman.", "options": ["에", "에서"], "why": "있어요 bilan 에 keladi."},
+    {"type": "cloze", "ko": "친구{하고|join} 영화를 봐요.", "uz": "Doʻstim bilan kino koʻraman.", "options": ["하고", "에서"], "why": "“Bilan” — 하고."},
+    {"type": "order", "uz": "Kutubxonada kitob oʻqiyman.", "tiles": ["도서관에서", "책을", "읽어요"], "extra": ["도서관에"], "also": ["책을 도서관에서 읽어요"]},
+    {"type": "order", "uz": "Maktabdan uyga boraman.", "tiles": ["학교에서", "집에", "가요"], "extra": ["집이"]},
+    {"type": "choice", "prompt": "“저는 학생이에요. 말리카 씨는요?” Soʻnggi savol nimani bildiradi?", "options": ["Malika kim?", "Malika, siz-chi?", "Malika qayerda?"], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "도서관{에서|place} 공부해요.", "uz": "Kutubxonada dars qilaman."},
+      {"id": "c2", "ko": "집{에|place} 있어요.", "uz": "Uydaman."},
+      {"id": "c3", "ko": "학교{에서|place} 집에 가요.", "uz": "Maktabdan uyga boraman."},
+      {"id": "c4", "ko": "친구{하고|join} 같이 공부해요.", "uz": "Doʻstim bilan birga dars qilaman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "집에서 쉬어요.", "uz": "Uyda dam olaman."},
+      {"id": "s2", "ko": "공원에서 뭐 해요?", "uz": "Parkda nima qilasiz?"},
+      {"id": "s3", "ko": "여기에서 쉬어요.", "uz": "Bu yerda dam olaman."}
+    ]
+  }
+}

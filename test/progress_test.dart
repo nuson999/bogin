@@ -12,7 +12,11 @@ import 'support.dart';
 void main() {
   late Course course;
   late DateTime now;
-  setUpAll(() async => course = await loadCourse());
+  late Lesson first;
+  setUpAll(() async {
+    course = await loadCourse();
+    first = course.lessons.singleWhere((l) => l.id == 'a1-01');
+  });
   setUp(() => now = DateTime(2027, 1, 4, 9));
 
   Future<Progress> open(Storage s) => Progress.open(course, s, now: () => now);
@@ -32,7 +36,7 @@ void main() {
     final p = await open(MemoryStorage());
     expect(p.waiting, 0);
     expect(p.next, isNull);
-    await p.completeLesson(course.lessons.first);
+    await p.completeLesson(first);
     expect(p.waiting, 10);
     await finishDay(p);
     expect(p.studiedCards, 10);
@@ -41,13 +45,13 @@ void main() {
     now = now.add(const Duration(days: 1));
     expect(p.waiting, greaterThan(0));
     await finishDay(p);
-    expect(p.studiedCards, course.lessons.first.cards.length);
+    expect(p.studiedCards, first.cards.length);
   });
 
   test('remembering pushes a card out, forgetting brings it back', () async {
     final p = await open(MemoryStorage());
     await p.updateSettings(() => p.newPerDay = 1);
-    await p.completeLesson(course.lessons.first);
+    await p.completeLesson(first);
     final id = p.next!.id;
     final gaps = <int>[];
     for (var i = 0; i < 4; i++) {
@@ -67,18 +71,18 @@ void main() {
     final dir = await Directory.systemTemp.createTemp('bogin');
     addTearDown(() => dir.delete(recursive: true));
     var p = await open(FileStorage(dir));
-    await p.completeLesson(course.lessons.first);
+    await p.completeLesson(first);
     final card = p.next!;
     await p.answer(card, Rating.good);
     final due = p.dueOf(card.id);
 
     p = await open(FileStorage(dir));
-    expect(p.isDone(course.lessons.first), isTrue);
+    expect(p.isDone(first), isTrue);
     expect(p.dueOf(card.id), due);
 
     File('${dir.path}/progress.json').writeAsStringSync('{"version": 1, "les');
     p = await open(FileStorage(dir));
-    expect(p.isDone(course.lessons.first), isTrue);
+    expect(p.isDone(first), isTrue);
   });
 
   test('unreadable progress is set aside, not overwritten', () async {
@@ -86,7 +90,7 @@ void main() {
     addTearDown(() => dir.delete(recursive: true));
     File('${dir.path}/progress.json').writeAsStringSync('broken');
     final p = await open(FileStorage(dir));
-    await p.completeLesson(course.lessons.first);
+    await p.completeLesson(first);
     final kept = dir.listSync().where((f) => f.path.endsWith('.unreadable'));
     expect(File(kept.single.path).readAsStringSync(), 'broken');
   });
@@ -94,7 +98,7 @@ void main() {
   test('a backup restores everything on another phone', () async {
     final a = await open(MemoryStorage());
     await a.updateSettings(() => a.fourButtons = true);
-    await a.completeLesson(course.lessons.first);
+    await a.completeLesson(first);
     await finishDay(a);
     final file = await a.exportBackup();
 
@@ -107,7 +111,7 @@ void main() {
 
   test('a wrong backup file changes nothing', () async {
     final p = await open(MemoryStorage());
-    await p.completeLesson(course.lessons.first);
+    await p.completeLesson(first);
     final before = await p.exportBackup();
     for (final bad in [
       'hello',

@@ -8,20 +8,20 @@
   "letters": [
     {
       "title": "ㄲ ㄸ ㅃ ㅆ ㅉ",
-      "body": "Bu harflar bir xil ikki harfdan tuzilgan. Ularni aytganda tomoq taranglashadi va havo deyarli chiqmaydi. “Ikki” soʻzidagi “kk” va “katta” soʻzidagi “tt”ni eslang: til yoki lab bir lahza ushlab turiladi, keyin keskin ochiladi.",
+      "body": "Bu harflar ikkita bir xil harfdan tuzilgan. Ularni aytganda tomoq taranglashadi va havo deyarli chiqmaydi. “Ikki” soʻzidagi “kk” va “katta” soʻzidagi “tt”ni eslang: til yoki lab bir lahza ushlab turiladi, keyin keskin ochiladi.",
       "letters": [
-        {"id": "kk", "ko": "ㄲ", "say": "까", "read": "kka", "uz": "Taranglashgan “k”: havo chiqmaydi."},
-        {"id": "tt", "ko": "ㄸ", "say": "따", "read": "tta", "uz": "Taranglashgan “t”: havo chiqmaydi."},
-        {"id": "pp", "ko": "ㅃ", "say": "빠", "read": "ppa", "uz": "Taranglashgan “p”: havo chiqmaydi."},
+        {"id": "kk", "ko": "ㄲ", "say": "까", "read": "kka", "uz": "Taranglashgan “k”: havo deyarli chiqmaydi."},
+        {"id": "tt", "ko": "ㄸ", "say": "따", "read": "tta", "uz": "Taranglashgan “t”: havo deyarli chiqmaydi."},
+        {"id": "pp", "ko": "ㅃ", "say": "빠", "read": "ppa", "uz": "Taranglashgan “p”: havo deyarli chiqmaydi."},
         {"id": "ss", "ko": "ㅆ", "say": "싸", "read": "ssa", "uz": "Taranglashgan, kuchli “s”."},
-        {"id": "jj", "ko": "ㅉ", "say": "짜", "read": "jja", "uz": "Taranglashgan “ch”: havo chiqmaydi."}
+        {"id": "jj", "ko": "ㅉ", "say": "짜", "read": "jja", "uz": "Taranglashgan “ch”: havo deyarli chiqmaydi."}
       ]
     },
     {
       "title": "Uch xil tovush",
-      "body": "Har qatorda uchta boʻgʻin bor: oddiy, havoli, qoʻshaloq. Ularni ketma-ket tinglab, farqini toping.",
+      "body": "Boʻgʻinlar uchtadan guruhlangan: oddiy, havoli, qoʻshaloq (가 — 카 — 까). Ularni ketma-ket tinglab, farqini toping.",
       "practice": {"가": "ga", "카": "ka", "까": "kka", "다": "da", "타": "ta", "따": "tta", "바": "ba", "파": "pa", "빠": "ppa", "자": "ja", "차": "cha", "짜": "jja"},
-      "trap": "Bu farq maʼnoni oʻzgartiradi. Boshida qiyin tuyulishi tabiiy, quloq asta-sekin oʻrganadi."
+      "trap": "Bu farq maʼnoni oʻzgartiradi. Boshida qiyin tuyulishi tabiiy, quloq asta-sekin koʻnikadi."
     }
   ],
   "words": [

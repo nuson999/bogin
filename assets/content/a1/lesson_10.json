@@ -1,0 +1,89 @@
+{
+  "id": "a1-10",
+  "level": "1A",
+  "number": 10,
+  "title": "Bugun havo sovuq",
+  "titleKo": "오늘은 추워요",
+  "goal": "Ob-havo va narsalarni taʼriflaysiz, “-ma-” va “emas” bilan inkor qilasiz.",
+  "words": [
+    {"id": "nalssi", "ko": "날씨", "uz": "ob-havo"},
+    {"id": "chupda", "ko": "춥다", "uz": "sovuq boʻlmoq", "note": "Havo haqida va “sovqotyapman” maʼnosida aytiladi."},
+    {"id": "deopda", "ko": "덥다", "uz": "issiq boʻlmoq", "note": "Havo haqida va “isib ketdim” maʼnosida aytiladi."},
+    {"id": "jota", "ko": "좋다", "uz": "yaxshi boʻlmoq", "homograph": "1", "note": "[조타] deb oʻqiladi."},
+    {"id": "keuda", "ko": "크다", "uz": "katta boʻlmoq"},
+    {"id": "jakda", "ko": "작다", "uz": "kichik boʻlmoq"},
+    {"id": "bissada", "ko": "비싸다", "uz": "qimmat boʻlmoq"},
+    {"id": "ssada", "ko": "싸다", "uz": "arzon boʻlmoq", "homograph": "5"},
+    {"id": "masitda", "ko": "맛있다", "uz": "mazali boʻlmoq", "note": "[마싣따] deb oʻqiladi."},
+    {"id": "manta", "ko": "많다", "uz": "koʻp boʻlmoq", "note": "[만타] deb oʻqiladi. 많아요 — [마나요]."},
+    {"id": "aju", "ko": "아주", "uz": "juda"},
+    {"id": "bi", "ko": "비", "uz": "yomgʻir", "homograph": "3", "note": "비가 와요 — yomgʻir yogʻyapti, soʻzma-soʻz “yomgʻir kelyapti”."}
+  ],
+  "grammar": [
+    {
+      "id": "adjective",
+      "title": "좋아요, 비싸요  ↔  yaxshi, qimmat",
+      "body": "Koreyschada sifat feʼl kabi oʻzgaradi: lugʻatda 다 bilan tugaydi, gapda 아요/어요 oladi. 좋다 — 좋아요, 비싸다 — 비싸요, 맛있다 — 맛있어요, 크다 — 커요.",
+      "examples": [
+        {"id": "ex1", "ko": "날씨가 좋{아요|tense}.", "uz": "Havo yaxshi."},
+        {"id": "ex2", "ko": "이 가방은 아주 {비싸요|tense}.", "uz": "Bu sumka juda qimmat."}
+      ],
+      "trap": "Sifatdan keyin 이에요 qoʻyilmaydi: 좋이에요 emas, 좋아요. “Bu” ot oldida kelsa 이 boʻladi: 이 가방 — bu sumka."
+    },
+    {
+      "id": "bieup",
+      "title": "ㅂ ning oʻzgarishi: 춥다 — 추워요",
+      "body": "Negizi ㅂ bilan tugagan koʻp sifatlarda 어요 oldida ㅂ tushib, 워 paydo boʻladi: 춥다 — 추워요, 덥다 — 더워요.",
+      "examples": [
+        {"id": "ex3", "ko": "오늘은 {추워요|tense}.", "uz": "Bugun sovuq."},
+        {"id": "ex4", "ko": "어제는 {더웠어요|tense}.", "uz": "Kecha issiq {edi|tense}."}
+      ],
+      "trap": "Tovush oʻzgarishi oʻzbekchada ham bor: “kitob” — “kitobi”, lekin “qishloq” — “qishlogʻi”. Bunday soʻzlarni ikkala shaklida yodlang."
+    },
+    {
+      "id": "not",
+      "title": "안  ↔  -ma-, emas",
+      "body": "Inkor uchun feʼl yoki sifat oldiga 안 qoʻyiladi va alohida yoziladi.",
+      "examples": [
+        {"id": "ex5", "ko": "오늘은 학교에 {안|negation} 가요.", "uz": "Bugun maktabga bor{ma|negation}yman."},
+        {"id": "ex6", "ko": "이 사과는 {안|negation} 비싸요.", "uz": "Bu olma qimmat {emas|negation}."}
+      ],
+      "trap": "Oʻzbekchada inkor feʼlning ichida yoki oxirida, koreyschada esa oldida turadi. “Ot + 하다” feʼllarida 안 하다 dan oldin keladi: 공부 안 해요. 좋아하다 esa boʻlinmaydi: 안 좋아해요. 있어요 ning aksi — 없어요, 이에요 niki — 아니에요."
+    }
+  ],
+  "dialogue": {
+    "scene": "Minjun va Malika koʻchaga chiqmoqchi.",
+    "lines": [
+      {"who": "민준", "ko": "오늘 날씨가 어때요?", "uz": "Bugun ob-havo qanday?"},
+      {"who": "말리카", "ko": "{추워요|tense}. 그리고 비가 {와요|tense}.", "uz": "Sovuq. Yomgʻir ham yogʻ{yapti|tense}."},
+      {"who": "민준", "ko": "그럼 공원에 {안|negation} 가요?", "uz": "Unda parkka bor{ma|negation}ysizmi?"},
+      {"who": "말리카", "ko": "네, {안|negation} 가요. 식당에 가요. 여기 식당이 맛있{어요|tense}.", "uz": "Ha, bor{ma|negation}yman. Oshxonaga boraman. Bu yerdagi oshxonaning ovqati mazali."},
+      {"who": "민준", "ko": "{비싸요|tense}{?|question}", "uz": "Qimmat{mi|question}?"},
+      {"who": "말리카", "ko": "아니요, 아주 {싸요|tense}.", "uz": "Yoʻq, juda arzon."}
+    ],
+    "note": "어때요? — “qanday?”. 그럼 — “unda”. “Bormaysizmi?” savoliga rozi boʻlsangiz, 네 deysiz: “Ha, bormayman”. Oʻzbekchada bunday javobda koʻpincha “Yoʻq, bormayman” ham deymiz, koreyschada esa 아니요 “yoʻq, boraman” degan maʼnoni beradi."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“qimmat boʻlmoq” koreyschada qanday boʻladi?", "options": ["싸다", "비싸다", "작다"], "answer": 1},
+    {"type": "choice", "prompt": "덥다 qanday shaklga kiradi?", "options": ["덥어요", "더워요", "더어요"], "answer": 1, "why": "ㅂ tushib, 워 paydo boʻladi."},
+    {"type": "cloze", "ko": "날씨가 좋{아요|tense}.", "uz": "Havo yaxshi.", "options": ["아요", "이에요"], "why": "Sifat feʼl kabi oʻzgaradi, 이에요 qoʻshilmaydi."},
+    {"type": "cloze", "ko": "저는 커피를 {안|negation} 마셔요.", "uz": "Men qahva ichmayman.", "options": ["안", "아니요"], "why": "“-ma-” — 안, u feʼl oldida turadi."},
+    {"type": "choice", "prompt": "“Dars qilmayman” qanday boʻladi?", "options": ["안 공부해요.", "공부 안 해요.", "공부해요 안."], "answer": 1},
+    {"type": "order", "uz": "Bugun juda sovuq.", "tiles": ["오늘은", "아주", "추워요"], "extra": ["춥어요"]},
+    {"type": "order", "uz": "Bu sumka katta.", "tiles": ["이", "가방은", "커요"], "extra": ["이거"], "why": "“Bu” ot oldida kelsa, 이."},
+    {"type": "choice", "prompt": "비가 와요.", "options": ["Sovuq boʻlyapti.", "Yomgʻir yogʻyapti.", "Havo yaxshi."], "answer": 1}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "날씨가 좋{아요|tense}.", "uz": "Havo yaxshi. (좋다)"},
+      {"id": "c2", "ko": "오늘은 {추워요|tense}.", "uz": "Bugun sovuq. (춥다)"},
+      {"id": "c3", "ko": "어제는 {더웠어요|tense}.", "uz": "Kecha issiq edi. (덥다)"},
+      {"id": "c4", "ko": "오늘은 학교에 {안|negation} 가요.", "uz": "Bugun maktabga bormayman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "이 가방은 아주 비싸요.", "uz": "Bu sumka juda qimmat."},
+      {"id": "s2", "ko": "오늘 날씨가 어때요?", "uz": "Bugun ob-havo qanday?"},
+      {"id": "s3", "ko": "비가 와요.", "uz": "Yomgʻir yogʻyapti."}
+    ]
+  }
+}

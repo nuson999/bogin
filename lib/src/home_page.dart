@@ -42,9 +42,9 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
     if (mounted) setState(() {});
   }
 
-  Iterable<Lesson> _level(String level) => AppScope.progressOf(
-    context,
-  ).course.lessons.where((l) => l.level == level);
+  Iterable<Lesson> _level(String level) =>
+      AppScope.progressOf(context).course.lessons
+          .where((l) => l.level == level);
 
   List<Widget> _tiles(String level) => [
     for (final l in _level(level))

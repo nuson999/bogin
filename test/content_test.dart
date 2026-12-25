@@ -25,6 +25,11 @@ void main() {
     expect(listed.length, listed.toSet().length);
   });
 
+  test('a word is taught once', () {
+    final words = [for (final l in course.lessons) ...l.words.map((w) => w.ko)];
+    expect(words.toSet().length, words.length, reason: '$words');
+  });
+
   test('ids are unique', () {
     final cards = [for (final l in course.lessons) ...l.cards.map((c) => c.id)];
     expect(cards.toSet().length, cards.length);
@@ -79,8 +84,8 @@ void main() {
         for (var i = 1; i < m.segments.length; i++) {
           final before = m.segments[i - 1].text;
           final expected = switch (m.segments[i].text) {
-            '이에요' || '은' => true,
-            '예요' || '는' => false,
+            '이에요' || '이었어요' || '은' || '이' || '을' => true,
+            '예요' || '였어요' || '는' || '가' || '를' => false,
             _ => null,
           };
           if (expected != null) {
@@ -99,8 +104,14 @@ void main() {
           expect(e.options.toSet().length, e.options.length);
         case ClozeExercise():
           expect(e.options, contains(e.answer), reason: e.ko.source);
+        case ListenExercise():
+          expect(e.options, contains(e.ko));
+          expect(e.options.toSet().length, e.options.length);
         case OrderExercise():
           expect(e.tiles.toSet().intersection(e.extra.toSet()), isEmpty);
+          for (final o in e.also) {
+            expect(o.split(' ')..sort(), e.tiles.join(' ').split(' ')..sort());
+          }
       }
     }
   });

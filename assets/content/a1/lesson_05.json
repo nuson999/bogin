@@ -1,0 +1,86 @@
+{
+  "id": "a1-05",
+  "level": "1A",
+  "number": 5,
+  "title": "Nima qilyapsiz?",
+  "titleKo": "지금 뭐 해요?",
+  "goal": "Nima qilayotganingizni va nimani yoqtirishingizni aytasiz.",
+  "words": [
+    {"id": "hada", "ko": "하다", "uz": "qilmoq"},
+    {"id": "gongbu", "ko": "공부하다", "uz": "oʻqimoq, dars qilmoq", "note": "Kitobni oʻqish — 읽다, bilim olish — 공부하다."},
+    {"id": "il", "ko": "일하다", "uz": "ishlamoq"},
+    {"id": "jeonhwa", "ko": "전화하다", "uz": "telefon qilmoq"},
+    {"id": "joahada", "ko": "좋아하다", "uz": "yoqtirmoq, yaxshi koʻrmoq"},
+    {"id": "sada", "ko": "사다", "uz": "sotib olmoq"},
+    {"id": "mannada", "ko": "만나다", "uz": "uchrashmoq"},
+    {"id": "keopi", "ko": "커피", "uz": "qahva"},
+    {"id": "ppang", "ko": "빵", "uz": "non", "note": "Yumshoq bulochka va shirin nonlar ham 빵."},
+    {"id": "yeonghwa", "ko": "영화", "uz": "kino, film"},
+    {"id": "hangugeo", "ko": "한국어", "uz": "koreys tili", "note": "[한구거] deb oʻqiladi."},
+    {"id": "maeil", "ko": "매일", "uz": "har kuni"}
+  ],
+  "grammar": [
+    {
+      "id": "object",
+      "title": "을 / 를  ↔  -ni",
+      "body": "을/를 harakat nimaga qaratilganini koʻrsatadi, xuddi “-ni” kabi. Undoshdan keyin — 을, unlidan keyin — 를.",
+      "examples": [
+        {"id": "ex1", "ko": "책{을|object} 읽어요.", "uz": "Kitob{ni|object} oʻqiyman."},
+        {"id": "ex2", "ko": "커피{를|object} 마셔요.", "uz": "Qahva ichaman."}
+      ],
+      "trap": "Oʻzbekchada “qahva ichaman” deganda “-ni” tushib qoladi. Koreyschada esa bunday gapda ham 를 qoʻyish odatiy. Ogʻzaki nutqda u baʼzan tushadi."
+    },
+    {
+      "id": "hada-verb",
+      "title": "하다  ↔  qilmoq",
+      "body": "Oʻzbekchada “telefon qilmoq”, “dars qilmoq” deganimizdek, koreyschada ham otga 하다 qoʻshib feʼl yasaladi. 하다 ning shakli alohida: 해요.",
+      "examples": [
+        {"id": "ex3", "ko": "저는 매일 공부{해요|tense}.", "uz": "Men har kuni dars qil{aman|tense}."},
+        {"id": "ex4", "ko": "민준 씨는 은행에 전화{해요|tense}.", "uz": "Minjun bankka telefon qil{yapti|tense}."}
+      ],
+      "trap": "하다 dan 하아요 emas, 해요 boʻladi. 공부하다, 일하다, 좋아하다 — hammasi shunday."
+    },
+    {
+      "id": "verbs-with-reul",
+      "title": "를 har doim ham “-ni” emas",
+      "body": "Baʼzi feʼllar oʻzbekchada “-ni” emas, boshqa qoʻshimcha yoki koʻmakchi talab qiladi. “Uchrashmoq” feʼlidan oldin “bilan” keladi, koreyscha 만나다 dan oldin esa 을/를.",
+      "examples": [
+        {"id": "ex5", "ko": "친구{를|object} 만나요.", "uz": "Doʻstim bilan uchrashaman."},
+        {"id": "ex6", "ko": "저는 한국 영화{를|object} 좋아해요.", "uz": "Menga koreys filmlari yoqadi."}
+      ],
+      "trap": "Feʼlni qoʻshimchasi bilan birga yodlang: 을/를 만나다, 을/를 좋아하다."
+    }
+  ],
+  "dialogue": {
+    "scene": "Minjun Malikaga telefon qildi.",
+    "lines": [
+      {"who": "민준", "ko": "말리카 씨, 지금 뭐 {해요|tense}?", "uz": "Malika, hozir nima qil{yapsiz|tense}?"},
+      {"who": "말리카", "ko": "빵{을|object} 먹어요. 민준 씨는 뭐 {해요|tense}?", "uz": "Non yeyapman. Siz-chi, Minjun, nima qil{yapsiz|tense}?"},
+      {"who": "민준", "ko": "저는 영화{를|object} 봐요. 말리카 씨도 영화{를|object} 좋아해요?", "uz": "Men kino koʻryapman. Malika, siz ham kino{ni|object} yaxshi koʻrasizmi?"},
+      {"who": "말리카", "ko": "네, 한국 영화{를|object} 좋아해요. 매일 봐요.", "uz": "Ha, koreys filmlari{ni|object} yaxshi koʻraman. Har kuni koʻraman."}
+    ],
+    "note": "뭐 dan keyin 를 koʻpincha aytilmaydi: 뭐 해요?"
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“uchrashmoq” koreyschada qanday boʻladi?", "options": ["만나다", "사다", "하다"], "answer": 0},
+    {"type": "choice", "prompt": "매일", "options": ["bugun", "har kuni", "hozir"], "answer": 1},
+    {"type": "cloze", "ko": "빵{을|object} 먹어요.", "uz": "Non yeyman.", "options": ["을", "를"], "why": "빵 undosh (ㅇ) bilan tugaydi, shuning uchun 을."},
+    {"type": "cloze", "ko": "영화{를|object} 봐요.", "uz": "Kino koʻraman.", "options": ["을", "를"], "why": "영화 unli bilan tugaydi, shuning uchun 를."},
+    {"type": "choice", "prompt": "공부하다 qanday shaklga kiradi?", "options": ["공부하요", "공부해요", "공부아요"], "answer": 1},
+    {"type": "order", "uz": "Men doʻstim bilan uchrashaman.", "tiles": ["저는", "친구를", "만나요"], "extra": ["친구에"], "why": "만나다 dan oldin 을/를 keladi."},
+    {"type": "order", "uz": "Hozir nima qilyapsiz?", "tiles": ["지금", "뭐", "해요?"], "extra": ["누구"]},
+    {"type": "cloze", "ko": "한국어를 공부{해요|tense}.", "uz": "Koreys tilini oʻqiyapman.", "options": ["하요", "해요"], "why": "하다 — 해요."}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "책{을|object} 읽어요.", "uz": "Kitobni oʻqiyman."},
+      {"id": "c2", "ko": "커피{를|object} 마셔요.", "uz": "Qahva ichaman."},
+      {"id": "c3", "ko": "저는 매일 공부{해요|tense}.", "uz": "Men har kuni dars qilaman. (공부하다)"},
+      {"id": "c4", "ko": "친구{를|object} 만나요.", "uz": "Doʻstim bilan uchrashaman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "지금 뭐 해요?", "uz": "Hozir nima qilyapsiz?"},
+      {"id": "s2", "ko": "저는 한국 영화를 좋아해요.", "uz": "Men koreys filmlarini yaxshi koʻraman."}
+    ]
+  }
+}

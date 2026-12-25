@@ -1,0 +1,93 @@
+{
+  "id": "a1-07",
+  "level": "1A",
+  "number": 7,
+  "title": "Soat nechada?",
+  "titleKo": "몇 시에 만나요?",
+  "goal": "Soatni aytasiz va uchrashuv vaqtini kelishasiz.",
+  "words": [
+    {"id": "hana", "ko": "하나", "uz": "bir"},
+    {"id": "dul", "ko": "둘", "uz": "ikki"},
+    {"id": "set", "ko": "셋", "uz": "uch"},
+    {"id": "net", "ko": "넷", "uz": "toʻrt"},
+    {"id": "daseot", "ko": "다섯", "uz": "besh"},
+    {"id": "yeoseot", "ko": "여섯", "uz": "olti"},
+    {"id": "ilgop", "ko": "일곱", "uz": "yetti"},
+    {"id": "yeodeol", "ko": "여덟", "uz": "sakkiz", "note": "[여덜] deb oʻqiladi."},
+    {"id": "ahop", "ko": "아홉", "uz": "toʻqqiz"},
+    {"id": "yeol", "ko": "열", "uz": "oʻn"},
+    {"id": "si", "ko": "시", "uz": "soat (vaqt aytganda)", "homograph": "10", "note": "한 시 — soat bir. Buyum boʻlgan soat — 시계."},
+    {"id": "ban", "ko": "반", "uz": "yarim", "homograph": "1"},
+    {"id": "myeot", "ko": "몇", "uz": "necha, nechta"},
+    {"id": "achim", "ko": "아침", "uz": "ertalab; nonushta"},
+    {"id": "sueop", "ko": "수업", "uz": "dars, mashgʻulot"},
+    {"id": "ireonada", "ko": "일어나다", "uz": "oʻrnidan turmoq, uygʻonmoq"}
+  ],
+  "grammar": [
+    {
+      "id": "clock",
+      "title": "한 시, 두 시  ↔  soat bir, soat ikki",
+      "body": "Koreyschada son oldin, 시 keyin turadi. Birinchi toʻrt son 시 oldida qisqaradi: 하나 — 한, 둘 — 두, 셋 — 세, 넷 — 네. Beshdan oʻngacha oʻzgarmaydi: 다섯 시, 여섯 시.",
+      "examples": [
+        {"id": "ex1", "ko": "지금 {한|counter} 시예요.", "uz": "Hozir soat {bir|counter}."},
+        {"id": "ex2", "ko": "지금 {세|counter} 시 반이에요.", "uz": "Hozir soat {uch|counter} yarim."}
+      ],
+      "trap": "Oʻn bir — 열하나, oʻn ikki — 열둘. Soat aytganda ular ham qisqaradi: 열한 시, 열두 시."
+    },
+    {
+      "id": "time",
+      "title": "에  ↔  -da (vaqt)",
+      "body": "Vaqtga ham 에 qoʻshiladi, xuddi “soat yettida” kabi.",
+      "examples": [
+        {"id": "ex3", "ko": "일곱 시{에|place} 일어나요.", "uz": "Soat yetti{da|place} turaman."},
+        {"id": "ex4", "ko": "몇 시{에|place} 만나요?", "uz": "Soat necha{da|place} uchrashamiz?"}
+      ],
+      "trap": "오늘 (bugun), 지금 (hozir), 매일 (har kuni) soʻzlariga 에 qoʻshilmaydi. Oʻzbekchada ham “bugunda” demaymiz."
+    },
+    {
+      "id": "until",
+      "title": "부터 / 까지  ↔  -dan / -gacha",
+      "body": "부터 vaqtning boshlanishini, 까지 tugashini bildiradi. Ikkalasi ham otga qoʻshilib yoziladi.",
+      "examples": [
+        {"id": "ex5", "ko": "아홉 시{부터|place} 열 시{까지|place} 공부해요.", "uz": "Soat toʻqqiz{dan|place} oʻn{gacha|place} dars qilaman."},
+        {"id": "ex6", "ko": "아침{부터|place} 일해요.", "uz": "Ertalab{dan|place} ishlayman."}
+      ],
+      "trap": "Oʻzbekchada vaqtga ham, joyga ham “-dan” qoʻshiladi. Koreyschada vaqtga odatda 부터, joyga 에서 keladi. 까지 ikkalasiga ham toʻgʻri keladi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Malika va Minjun koreys tili darsi haqida gaplashmoqda.",
+    "lines": [
+      {"who": "말리카", "ko": "민준 씨, 지금 몇 시예요?", "uz": "Minjun, hozir soat necha?"},
+      {"who": "민준", "ko": "{아홉|counter} 시 반이에요.", "uz": "Soat {toʻqqiz|counter} yarim."},
+      {"who": "말리카", "ko": "한국어 수업은 몇 시{에|place} 있어요?", "uz": "Koreys tili darsi soat necha{da|place}?"},
+      {"who": "민준", "ko": "{열|counter} 시{부터|place} {열두|counter} 시{까지|place} 있어요.", "uz": "Soat {oʻn|counter}{dan|place} {oʻn ikki|counter}{gacha|place}."},
+      {"who": "말리카", "ko": "수업 후에 뭐 해요?", "uz": "Darsdan keyin nima qilasiz?"},
+      {"who": "민준", "ko": "{한|counter} 시{에|place} 친구를 만나요.", "uz": "Soat {bir|counter}{da|place} doʻstim bilan uchrashaman."}
+    ],
+    "note": "수업 후에 — “darsdan keyin”. 후 soʻzi “keyin” degani."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“besh” koreyschada qanday boʻladi?", "options": ["여섯", "다섯", "넷"], "answer": 1},
+    {"type": "choice", "prompt": "여덟", "options": ["yetti", "toʻqqiz", "sakkiz"], "answer": 2},
+    {"type": "cloze", "ko": "지금 {두|counter} 시예요.", "uz": "Hozir soat ikki.", "options": ["둘", "두"], "why": "시 oldida 둘 qisqarib, 두 boʻladi."},
+    {"type": "cloze", "ko": "일곱 시{에|place} 일어나요.", "uz": "Soat yettida turaman.", "options": ["에", "에서"], "why": "Vaqtga 에 qoʻshiladi."},
+    {"type": "cloze", "ko": "열 시{까지|place} 공부해요.", "uz": "Soat oʻngacha dars qilaman.", "options": ["부터", "까지"], "why": "“-gacha” — 까지."},
+    {"type": "order", "uz": "Hozir soat necha?", "tiles": ["지금", "몇", "시예요?"], "extra": ["뭐"]},
+    {"type": "order", "uz": "Soat uchda uchrashamiz.", "tiles": ["세", "시에", "만나요"], "extra": ["셋"], "why": "시 oldida 셋 emas, 세."},
+    {"type": "choice", "prompt": "열두 시 반", "options": ["12:30", "2:30", "10:30"], "answer": 0}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "지금 {한|counter} 시예요.", "uz": "Hozir soat bir. (하나)"},
+      {"id": "c2", "ko": "지금 {네|counter} 시예요.", "uz": "Hozir soat toʻrt. (넷)"},
+      {"id": "c3", "ko": "일곱 시{에|place} 일어나요.", "uz": "Soat yettida turaman."},
+      {"id": "c4", "ko": "아홉 시{부터|place} 일해요.", "uz": "Soat toʻqqizdan ishlayman."},
+      {"id": "c5", "ko": "열 시{까지|place} 공부해요.", "uz": "Soat oʻngacha dars qilaman."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "지금 몇 시예요?", "uz": "Hozir soat necha?"},
+      {"id": "s2", "ko": "몇 시에 만나요?", "uz": "Soat nechada uchrashamiz?"}
+    ]
+  }
+}
