@@ -141,8 +141,9 @@ class SettingsPage extends StatelessWidget {
       await p.importBackup(await file.readAsBytes());
       if (context.mounted) _say(context, 'Natijalar tiklandi.');
     } on BackupFormatException {
-      if (context.mounted)
+      if (context.mounted) {
         _say(context, 'Bu fayl Boʻgʻin zaxira nusxasi emas.');
+      }
     } catch (_) {
       if (context.mounted) _say(context, 'Faylni ochib boʻlmadi.');
     }
