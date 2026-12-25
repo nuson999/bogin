@@ -7,7 +7,7 @@
 | Levels | 1A to 4B as a pace reference only. First full APK: 8 Hangul lessons + 12 at 1A. Play release: through 1B |
 | Lesson | About 10 minutes: words, grammar match, dialogue, exercises, review cards |
 | Memory | FSRS at 90%, 10 new cards a day. Two buttons by default, four optional |
-| Audio | MeloTTS, made ahead and shipped |
+| Audio | Supertonic 3, made ahead and shipped. MeloTTS was dropped: it says 바 as “da” and blurs 까, 타. `tool/judge.py` checks every take |
 | App | Offline; no account, server, ads, tracking or in-app AI; backup file |
 | Text | Uzbek Latin; Russian glosses optional; romanisation only in the Hangul lessons |
 | Look | Light theme |

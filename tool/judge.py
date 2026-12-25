@@ -26,7 +26,10 @@ def key(text: str) -> str:
     out = []
     for c in re.sub(r"[^가-힣]", "", text):
         i, v, f = split(c)
-        out.append(join(i, SAME.get(v, v), f))
+        v = SAME.get(v, v)
+        if i in (12, 13, 14):  # after ㅈ ㅉ ㅊ a "y" is not heard: 져 = 저
+            v = {2: 0, 6: 4, 7: 5, 12: 8, 17: 13}.get(v, v)
+        out.append(join(i, v, f))
     return "".join(out)
 
 

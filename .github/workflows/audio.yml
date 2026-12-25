@@ -7,25 +7,24 @@ permissions:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.10"
-      - name: Install MeloTTS
+      - name: Install the voice and the checker
         run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg libsndfile1
           pip install -q uv
-          uv pip install --system -q torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
-          uv pip install --system -q "setuptools<70" "numpy<2" git+https://github.com/myshell-ai/MeloTTS.git@209145371cff8fc3bd60d7be902ea69cbdb7965a python-mecab-ko
-          python -m unidic download
+          uv pip install --system -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          uv pip install --system -q "transformers<5" librosa soundfile supertonic==1.3.1
       - run: touch /tmp/start
-      - run: python tool/make_audio.py --shard ${{ matrix.shard }}/8
+      - run: python tool/make_audio.py --shard ${{ matrix.shard }}/18
       - run: |
           mkdir -p out/audio out/report
           find assets/audio -name '*.ogg' -newer /tmp/start -exec cp {} out/audio/ \;
