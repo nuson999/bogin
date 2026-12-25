@@ -1,0 +1,85 @@
+{
+  "id": "a1-01",
+  "level": "1A",
+  "number": 1,
+  "title": "Men talabaman",
+  "titleKo": "저는 학생이에요",
+  "goal": "Oʻzingizni tanishtirasiz va suhbatdoshingiz kimligini soʻraysiz.",
+  "words": [
+    {"id": "annyeong", "ko": "안녕하세요", "uz": "assalomu alaykum", "note": "Hurmat bilan salomlashish. Kunning istalgan vaqtida aytiladi. Javobda ham shu soʻz aytiladi."},
+    {"id": "jeo", "ko": "저", "uz": "men", "note": "Kamtarlik bilan aytiladigan “men”."},
+    {"id": "saram", "ko": "사람", "uz": "odam, kishi"},
+    {"id": "haksaeng", "ko": "학생", "uz": "oʻquvchi; talaba"},
+    {"id": "seonsaengnim", "ko": "선생님", "uz": "oʻqituvchi, ustoz"},
+    {"id": "hoesawon", "ko": "회사원", "uz": "kompaniya xodimi"},
+    {"id": "uisa", "ko": "의사", "uz": "shifokor"},
+    {"id": "chingu", "ko": "친구", "uz": "doʻst"},
+    {"id": "hanguk", "ko": "한국", "uz": "Koreya"},
+    {"id": "ujeubek", "ko": "우즈베키스탄", "uz": "Oʻzbekiston"},
+    {"id": "ne", "ko": "네", "uz": "ha", "homograph": "3"},
+    {"id": "aniyo", "ko": "아니요", "uz": "yoʻq", "note": "“Ha”ning aksi."}
+  ],
+  "grammar": [
+    {
+      "id": "copula",
+      "title": "이에요 / 예요  ↔  -man, -siz, -miz…",
+      "body": "Oʻzbekchada “talaba” soʻziga “-man” qoʻshib, “talabaman” deymiz. Koreyschada ham shunga oʻxshash: ot oxiriga 이에요 yoki 예요 qoʻshiladi. Ot undosh bilan tugasa — 이에요, unli bilan tugasa — 예요.",
+      "examples": [
+        {"id": "ex1", "ko": "저는 학생{이에요|copula}.", "uz": "Men talaba{man|copula}."},
+        {"id": "ex2", "ko": "저는 의사{예요|copula}.", "uz": "Men shifokor{man|copula}."}
+      ],
+      "trap": "Oʻzbekchada qoʻshimcha shaxsga qarab oʻzgaradi: -man, -siz, -miz. Koreyschada esa shaxsga qarab oʻzgarmaydi: “men” uchun ham, “siz” uchun ham 이에요/예요. Oʻzbekchada “u” uchun qoʻshimcha yoʻq, koreyschada esa 이에요/예요 baribir kerak."
+    },
+    {
+      "id": "topic",
+      "title": "은 / 는  ↔  gap kim yoki nima haqida",
+      "body": "은/는 gap kim yoki nima haqida ketayotganini koʻrsatadi. Ot undosh bilan tugasa — 은, unli bilan tugasa — 는. Oʻzbekchada bunday qoʻshimcha yoʻq. Ikki kishi yoki narsani solishtirganda 은/는 “esa” soʻziga yaqin.",
+      "examples": [
+        {"id": "ex3", "ko": "저{는|topic} 회사원이에요.", "uz": "Men kompaniya xodimiman."},
+        {"id": "ex4", "ko": "선생님{은|topic} 한국 사람이에요.", "uz": "Oʻqituvchi — koreyalik."}
+      ],
+      "trap": "은/는 qoʻshimchasini har safar “esa” deb tarjima qilmang. Koʻpincha u umuman tarjima qilinmaydi."
+    },
+    {
+      "id": "question",
+      "title": "Savol: 이에요?  ↔  -mi?",
+      "body": "Oʻzbekchada “ha” yoki “yoʻq” deb javob beriladigan savolda soʻzga “-mi” qoʻshamiz: “Talabamisiz?” 이에요/예요 bilan savol berganda esa hech narsa qoʻshilmaydi. Gapning oʻzi oʻzgarmaydi, faqat oxirida ovoz koʻtariladi.",
+      "examples": [
+        {"id": "ex5", "ko": "학생이에요{?|question}", "uz": "Talaba{mi|question}siz?"}
+      ],
+      "trap": "Koreyschada “siz” soʻzi koʻpincha tushib qoladi. Kim haqida gap ketayotgani vaziyatdan bilinadi."
+    }
+  ],
+  "dialogue": {
+    "scene": "Dilnoza va Minjun birinchi marta uchrashdi.",
+    "lines": [
+      {"who": "민준", "ko": "안녕하세요? 저{는|topic} 민준{이에요|copula}.", "uz": "Assalomu alaykum! Men Minjun{man|copula}."},
+      {"who": "딜노자", "ko": "안녕하세요? 저{는|topic} 딜노자{예요|copula}.", "uz": "Vaalaykum assalom! Men Dilnoza{man|copula}."},
+      {"who": "민준", "ko": "딜노자 씨{는|topic} 학생이에요{?|question}", "uz": "Dilnoza, siz talaba{mi|question}siz?"},
+      {"who": "딜노자", "ko": "네, 저{는|topic} 학생{이에요|copula}. 민준 씨{는|topic} 학생이에요{?|question}", "uz": "Ha, men talaba{man|copula}. Minjun, siz-chi? Siz talaba{mi|question}siz?"},
+      {"who": "민준", "ko": "아니요, 저{는|topic} 회사원{이에요|copula}.", "uz": "Yoʻq, men kompaniya xodimi{man|copula}."}
+    ],
+    "note": "씨 ismdan keyin qoʻyiladi va hurmat bildiradi. Oʻz ismingizga 씨 qoʻshmang."
+  },
+  "exercises": [
+    {"type": "choice", "prompt": "“doʻst” koreyschada qanday boʻladi?", "options": ["친구", "의사", "사람"], "answer": 0},
+    {"type": "choice", "prompt": "회사원", "options": ["oʻqituvchi", "kompaniya xodimi", "shifokor"], "answer": 1},
+    {"type": "cloze", "ko": "저는 의사{예요|copula}.", "uz": "Men shifokorman.", "options": ["이에요", "예요"], "why": "의사 unli bilan tugaydi, shuning uchun 예요."},
+    {"type": "cloze", "ko": "저는 회사원{이에요|copula}.", "uz": "Men kompaniya xodimiman.", "options": ["이에요", "예요"], "why": "회사원 undosh (ㄴ) bilan tugaydi, shuning uchun 이에요."},
+    {"type": "cloze", "ko": "선생님{은|topic} 한국 사람이에요.", "uz": "Oʻqituvchi — koreyalik.", "options": ["은", "는"], "why": "선생님 undosh (ㅁ) bilan tugaydi, shuning uchun 은."},
+    {"type": "order", "uz": "Men oʻzbekistonlikman.", "tiles": ["저는", "우즈베키스탄", "사람이에요"], "extra": ["사람은"], "why": "Tartib oʻzbekchadagidek: “men” boshida, “-man” oʻrnidagi 이에요 oxirida. “-lik” oʻrnida 사람 (odam) soʻzi keladi."},
+    {"type": "order", "uz": "Minjun, siz talabamisiz?", "tiles": ["민준", "씨는", "학생이에요?"], "extra": ["네"], "why": "Savolda ham soʻz tartibi oʻzgarmaydi."}
+  ],
+  "cards": {
+    "cloze": [
+      {"id": "c1", "ko": "저는 학생{이에요|copula}.", "uz": "Men talabaman."},
+      {"id": "c2", "ko": "저는 의사{예요|copula}.", "uz": "Men shifokorman."},
+      {"id": "c3", "ko": "저{는|topic} 회사원이에요.", "uz": "Men kompaniya xodimiman."},
+      {"id": "c4", "ko": "선생님{은|topic} 한국 사람이에요.", "uz": "Oʻqituvchi — koreyalik."}
+    ],
+    "sentences": [
+      {"id": "s1", "ko": "학생이에요?", "uz": "Talabamisiz?"},
+      {"id": "s2", "ko": "저는 우즈베키스탄 사람이에요.", "uz": "Men oʻzbekistonlikman."}
+    ]
+  }
+}

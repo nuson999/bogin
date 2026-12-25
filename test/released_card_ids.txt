@@ -1,0 +1,2 @@
+# Card ids in published versions. Learners have saved memory under them.
+# Add the new ids when tagging a release: dart run tool/release_ids.dart
