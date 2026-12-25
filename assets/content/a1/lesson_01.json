@@ -45,7 +45,7 @@
       "title": "Savol: 이에요?  ↔  -mi?",
       "body": "Oʻzbekchada “ha” yoki “yoʻq” deb javob beriladigan savolda soʻzga “-mi” qoʻshamiz: “Talabamisiz?” 이에요/예요 bilan savol berganda esa hech narsa qoʻshilmaydi. Gapning oʻzi oʻzgarmaydi, faqat oxirida ovoz koʻtariladi.",
       "examples": [
-        {"id": "ex5", "ko": "학생이에요{?|question}", "uz": "Talaba{mi|question}siz?"}
+        {"id": "ex5", "ko": "학생{이에요|copula}{?|question}", "uz": "Talaba{mi|question}{siz|copula}?"}
       ],
       "trap": "Koreyschada “siz” soʻzi koʻpincha tushib qoladi. Kim haqida gap ketayotgani vaziyatdan bilinadi."
     }
@@ -55,8 +55,8 @@
     "lines": [
       {"who": "민준", "ko": "안녕하세요? 저{는|topic} 민준{이에요|copula}.", "uz": "Assalomu alaykum! Men Minjun{man|copula}."},
       {"who": "딜노자", "ko": "안녕하세요? 저{는|topic} 딜노자{예요|copula}.", "uz": "Vaalaykum assalom! Men Dilnoza{man|copula}."},
-      {"who": "민준", "ko": "딜노자 씨{는|topic} 학생이에요{?|question}", "uz": "Dilnoza, siz talaba{mi|question}siz?"},
-      {"who": "딜노자", "ko": "네, 저{는|topic} 학생{이에요|copula}. 민준 씨{는|topic} 학생이에요{?|question}", "uz": "Ha, men talaba{man|copula}. Minjun, siz-chi? Siz talaba{mi|question}siz?"},
+      {"who": "민준", "ko": "딜노자 씨{는|topic} 학생{이에요|copula}{?|question}", "uz": "Dilnoza, siz talaba{mi|question}{siz|copula}?"},
+      {"who": "딜노자", "ko": "네, 저{는|topic} 학생{이에요|copula}. 민준 씨{는|topic} 학생{이에요|copula}{?|question}", "uz": "Ha, men talaba{man|copula}. Minjun, siz-chi? Siz talaba{mi|question}{siz|copula}?"},
       {"who": "민준", "ko": "아니요, 저{는|topic} 회사원{이에요|copula}.", "uz": "Yoʻq, men kompaniya xodimi{man|copula}."}
     ],
     "note": "씨 ismdan keyin qoʻyiladi va hurmat bildiradi. Oʻz ismingizga 씨 qoʻshmang."

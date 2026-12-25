@@ -31,7 +31,8 @@ jobs:
       - run: flutter test
       - name: Tag must match pubspec version
         if: env.TAGGED == 'true'
-        run: test "v$(sed -n 's/^version: \([^+]*\).*/\1/p' pubspec.yaml)" = "$GITHUB_REF_NAME"
+        run: |
+          test "v$(sed -n 's/^version: \([^+]*\).*/\1/p' pubspec.yaml)" = "$GITHUB_REF_NAME"
       - name: Unpack signing key
         if: env.TAGGED == 'true'
         env:
