@@ -15,6 +15,8 @@ Korean course for Uzbek speakers (Flutter, Android, offline). Decisions the owne
 - Lessons are JSON in `assets/content/<level>/`. Mark endings `{이에요|copula}`; the Uzbek partner
   gets the same role. A new role needs a colour in `theme.dart`.
 - New or changed Uzbek goes through the blind review in [docs/REVIEW.md](docs/REVIEW.md) before release.
+- Every lesson stands alone for learners who skip Hangul: a 1A lesson uses only words from 1A lessons up
+  to it, or explains them in its notes.
 - Never change or remove a card id listed in `test/released_card_ids.txt`: learners' memory hangs on it.
 - After changing Korean text: run the `audio` workflow, read its report, commit the artifact.
 - After adding words: `python tool/fetch_ru.py`, and read what it prints (homographs).

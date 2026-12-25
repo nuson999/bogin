@@ -9,11 +9,11 @@ Read the printed glosses: for a homograph the first entry can be the wrong word.
 Then set "homograph": "3" (the dictionary's entry number) on that lesson word, and
 "lemma": "있다" when the lesson shows another form than the dictionary.
 """
-import concurrent.futures as cf
 import html
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -32,13 +32,13 @@ def lines(page: str) -> list[str]:
 def lookup(word: str, homograph: str | None = None) -> str | None:
     req = urllib.request.Request(URL + urllib.parse.quote(word),
                                  headers={"User-Agent": "Mozilla/5.0"})
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             with urllib.request.urlopen(req, timeout=12) as r:
                 rows = lines(r.read().decode("utf-8"))
             break
         except OSError:
-            if attempt == 2:
+            if attempt == 1:
                 raise
     for i, row in enumerate(rows):
         # An entry is the exact headword, then its number and part of speech.
@@ -67,19 +67,26 @@ def main() -> None:
     old["source"] = ("국립국어원 한국어-러시아어 학습사전 (한국어기초사전), "
                      "https://krdict.korean.go.kr")
     old["license"] = "CC BY-SA 2.0 KR"
-    with cf.ThreadPoolExecutor(4) as pool:
-        jobs = {pool.submit(lookup, *q): w for w, q in todo.items()}
-        # Saved as they come, so an interrupted run loses nothing.
-        for job in cf.as_completed(jobs):
-            w = jobs[job]
-            if job.exception():
-                print(f"{w}: no answer from the dictionary, run again", flush=True)
-                continue
-            print(f"{w}: {job.result() or 'NOT FOUND'}", flush=True)
-            if job.result():
-                old["glosses"][w] = job.result()
-                OUT.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n",
-                               "utf-8", newline="\n")
+    # One request at a time: the site stopped answering when asked faster.
+    failed = 0
+    for w, q in todo.items():
+        try:
+            gloss = lookup(*q)
+        except OSError:
+            failed += 1
+            print(f"{w}: no answer", flush=True)
+            if failed == 3:
+                print("The dictionary is not answering. Run again later.")
+                break
+            continue
+        failed = 0
+        print(f"{w}: {gloss or 'NOT FOUND'}", flush=True)
+        if gloss:
+            # Saved as they come, so an interrupted run loses nothing.
+            old["glosses"][w] = gloss
+            OUT.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n",
+                           "utf-8", newline="\n")
+        time.sleep(1)
 
 
 if __name__ == "__main__":

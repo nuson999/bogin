@@ -13,6 +13,11 @@ There is no native reviewer yet, so every Uzbek string gets a second, independen
 This lowers the risk but does not replace a native speaker. Say so when asked about quality.
 
 ## Findings worth remembering
+- Verb rules need the ㄹ case: 놀 거예요, 놀러, 노세요, 놀까요. Reviewers found it missing four times.
+- A teacher takes honorific verbs (오세요, 계세요). Until those are taught, use a friend as the subject.
+- Order exercises: Korean allows 숙제를 어제 했어요 beside 어제 숙제를 했어요. List it in `also`.
+- “Xuddi … kabi” (exactly like) is nearly always too strong. 개 is not -ta for people or animals.
+- Romanised “o” is Uzbek “oʻ”, and ㅓ is close to Uzbek “o”. Say so wherever romanisation appears.
 - 이에요/예요 is polite: pair it with *siz* and `-siz`, never `-san`.
 - "Exactly like Uzbek" is usually too strong. Third person has no ending in Uzbek (Oʻqituvchi —
   koreyalik) but Korean still needs 이에요.

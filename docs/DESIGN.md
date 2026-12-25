@@ -16,4 +16,4 @@
 | Distribution | Free limited-distribution account first, then Google Play |
 | Licences | Code MIT, lessons CC BY-NC 4.0, dictionary data CC BY-SA |
 
-Not built yet: daily reminder (one a day, off by default), Hangul lessons, lessons 2 to 12.
+Not built yet: daily reminder (one a day, off by default), levels after 1A.

@@ -11,7 +11,7 @@ where the match breaks.
 
 > 저는 학생**이에요**. ↔ Men talaba**man**.
 
-- Original lessons, paced like the usual 1A to 4B levels. Lesson 1 is finished; more are coming.
+- Original lessons, paced like the usual 1A to 4B levels. Hangul (8 lessons) and 1A (12 lessons) are in.
 - Words, endings and whole sentences come back just before you would forget them (FSRS, 90% target).
 - Works fully offline. No account, ads or tracking. Progress can be saved to a backup file.
 
