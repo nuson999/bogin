@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/content/glosses_ru.json"
+SKIP = {"매일", "몇"}  # the dictionary's first gloss would mislead (“weekdays”, “several”)
 CACHE = ROOT / "build/krdict.json"
 URL = ("https://krdict.korean.go.kr/rus/dicMarinerSearch/search"
        "?nation=rus&nationCode=10&mainSearchWord=")
@@ -73,7 +74,7 @@ def main() -> None:
     for f in sorted((ROOT / "assets/content").glob("*/lesson_*.json")):
         words += [(w["ko"], (w.get("lemma", w["ko"]), w.get("homograph")))
                   for w in json.loads(f.read_text("utf-8"))["words"]]
-    todo = {w: q for w, q in words if w not in old["glosses"]}
+    todo = {w: q for w, q in words if w not in old["glosses"] and w not in SKIP}
     old["source"] = ("국립국어원 한국어-러시아어 학습사전 (한국어기초사전), "
                      "https://krdict.korean.go.kr")
     old["license"] = "CC BY-SA 2.0 KR"
