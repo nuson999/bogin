@@ -1,0 +1,46 @@
+{
+  "id": "h-01",
+  "level": "Hangul",
+  "number": 1,
+  "title": "Boʻgʻin va oltita unli",
+  "titleKo": "아 어 오 우 으 이",
+  "goal": "Koreys yozuvi qanday tuzilganini bilib olasiz va oltita unlini oʻqiysiz.",
+  "letters": [
+    {
+      "title": "Harflar boʻgʻinga yigʻiladi",
+      "body": "Koreys alifbosi hangul deb ataladi. Unda harflar ketma-ket tizilmaydi, balki boʻgʻin-boʻgʻin qilib yigʻiladi: bitta katak — bitta boʻgʻin. Masalan, 아이 (bola) soʻzida ikkita katak bor, demak, ikki boʻgʻin: a-i.\n\nHar bir boʻgʻin undosh harf bilan boshlanadi. Boʻgʻinda bosh undosh tovush boʻlmasa, uning oʻrniga ㅇ yoziladi. Bu yerda ㅇ oʻqilmaydi."
+    },
+    {
+      "title": "ㅏ ㅓ ㅣ — undoshning oʻng tomonida",
+      "body": "Tik chiziqli unlilar undoshning oʻng tomoniga yoziladi.",
+      "letters": [
+        {"id": "a", "ko": "ㅏ", "say": "아", "read": "a", "uz": "“Qalam” soʻzidagi “a” kabi. Ogʻiz keng ochiladi."},
+        {"id": "eo", "ko": "ㅓ", "say": "어", "read": "eo", "uz": "“Ona” soʻzidagi “o”ga yaqin, lekin lablar yumaloqlanmaydi."},
+        {"id": "i", "ko": "ㅣ", "say": "이", "read": "i", "uz": "“Kiyim” soʻzidagi “i” kabi, aniq aytiladi."}
+      ]
+    },
+    {
+      "title": "ㅗ ㅜ ㅡ — undoshning tagida",
+      "body": "Yotiq chiziqli unlilar undoshning tagiga yoziladi.",
+      "letters": [
+        {"id": "o", "ko": "ㅗ", "say": "오", "read": "o", "uz": "“Qoʻl” soʻzidagi “oʻ” kabi. Lablar yumaloqlanib, oldinga choʻziladi."},
+        {"id": "u", "ko": "ㅜ", "say": "우", "read": "u", "uz": "“Uzoq” soʻzidagi “u” kabi."},
+        {"id": "eu", "ko": "ㅡ", "say": "으", "read": "eu", "uz": "“Qiz” soʻzidagi qisqa “i”ga, ruscha “ы”ga yaqin. Lablar ikki yonga tortiladi."}
+      ],
+      "trap": "Lablarga qarang. ㅗ va ㅜ da lablar yumaloq, ㅓ va ㅡ da esa yumaloq emas. Lotincha “eo” va “eu” ikkita tovush emas, bitta tovushning belgisi."
+    }
+  ],
+  "words": [
+    {"id": "ai", "ko": "아이", "uz": "bola", "read": "a-i"},
+    {"id": "oi", "ko": "오이", "uz": "bodring", "read": "o-i"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "아", "options": ["어", "아", "오"]},
+    {"type": "listen", "ko": "우", "options": ["우", "으", "오"]},
+    {"type": "listen", "ko": "어", "options": ["오", "아", "어"]},
+    {"type": "listen", "ko": "으", "options": ["으", "우", "이"]},
+    {"type": "choice", "prompt": "Qaysi biri “o” deb oʻqiladi?", "options": ["아", "오", "우"], "answer": 1},
+    {"type": "choice", "prompt": "Qaysi unlida lablar yumaloqlanadi?", "options": ["ㅡ", "ㅓ", "ㅜ"], "answer": 2},
+    {"type": "choice", "prompt": "오이", "options": ["bola", "non", "bodring"], "answer": 2}
+  ]
+}

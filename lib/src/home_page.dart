@@ -42,6 +42,19 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
     if (mounted) setState(() {});
   }
 
+  Iterable<Lesson> _level(String level) => AppScope.progressOf(
+    context,
+  ).course.lessons.where((l) => l.level == level);
+
+  List<Widget> _tiles(String level) => [
+    for (final l in _level(level))
+      _LessonTile(
+        lesson: l,
+        done: AppScope.progressOf(context).isDone(l),
+        onTap: () => _open(LessonPage(lesson: l)),
+      ),
+  ];
+
   @override
   Widget build(BuildContext context) {
     final progress = AppScope.progressOf(context);
@@ -96,16 +109,23 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                   ),
                 ),
               const SizedBox(height: 12),
+              ExpansionTile(
+                title: Text('Hangul: harflar', style: t.titleLarge),
+                subtitle: Text(
+                  'Oʻqishni bilsangiz, 1A darajadan boshlang.',
+                  style: t.bodyMedium!.copyWith(color: Tones.muted),
+                ),
+                tilePadding: EdgeInsets.zero,
+                shape: const Border(),
+                initiallyExpanded: !_level('1A').any(progress.isDone),
+                children: _tiles('Hangul'),
+              ),
+              const SizedBox(height: 12),
               Text('1A daraja', style: t.titleLarge),
               const SizedBox(height: 12),
-              for (final l in progress.course.lessons)
-                _LessonTile(
-                  lesson: l,
-                  done: progress.isDone(l),
-                  onTap: () => _open(LessonPage(lesson: l)),
-                ),
+              ..._tiles('1A'),
               Text(
-                'Qolgan darslar tayyorlanmoqda.',
+                'Keyingi darajalar tayyorlanmoqda.',
                 style: t.bodyMedium!.copyWith(color: Tones.muted),
               ),
             ],

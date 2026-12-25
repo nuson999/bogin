@@ -1,0 +1,49 @@
+{
+  "id": "h-04",
+  "level": "Hangul",
+  "number": 4,
+  "title": "“Y” bilan boshlanadigan unlilar",
+  "titleKo": "ㅑ ㅕ ㅛ ㅠ ㅐ ㅔ ㅖ",
+  "goal": "Bir chiziq qoʻshilsa, unli qanday oʻzgarishini koʻrasiz.",
+  "letters": [
+    {
+      "title": "Yana bir chiziq — “y” tovushi",
+      "body": "Unliga yana bitta kalta chiziq qoʻshilsa, oldidan “y” eshitiladi: ㅏ — a, ㅑ — ya.",
+      "letters": [
+        {"id": "ya", "ko": "ㅑ", "say": "야", "read": "ya", "uz": "“Yaxshi” soʻzidagi “ya” kabi."},
+        {"id": "yeo", "ko": "ㅕ", "say": "여", "read": "yeo", "uz": "ㅓ oldiga “y” qoʻshiladi. Lablar yumaloqlanmaydi."},
+        {"id": "yo", "ko": "ㅛ", "say": "요", "read": "yo", "uz": "“Yoʻl” soʻzidagi “yoʻ” kabi."},
+        {"id": "yu", "ko": "ㅠ", "say": "유", "read": "yu", "uz": "“Yulduz” soʻzidagi “yu” kabi."}
+      ],
+      "trap": "Bitta kalta chiziq — “y”siz, ikkitasi — “y” bilan. ㅓ va ㅕ, ㅗ va ㅛ ni chiziqlar soniga qarab ajrating."
+    },
+    {
+      "title": "“E” tovushi: ㅐ ㅔ",
+      "body": "ㅐ va ㅔ hozirgi nutqda deyarli bir xil eshitiladi. Yozuvda esa ular boshqa-boshqa harf, shuning uchun soʻzni yozilishi bilan birga yodlang.",
+      "letters": [
+        {"id": "ae", "ko": "ㅐ", "say": "애", "read": "ae", "uz": "“Erta” soʻzidagi “e” kabi."},
+        {"id": "e", "ko": "ㅔ", "say": "에", "read": "e", "uz": "Bu ham “erta” soʻzidagi “e” kabi."},
+        {"id": "ye", "ko": "ㅖ", "say": "예", "read": "ye", "uz": "“Yer” soʻzidagi “ye” kabi."}
+      ],
+      "practice": {"며": "myeo", "겨": "gyeo", "교": "gyo", "묘": "myo", "뉴": "nyu", "뮤": "myu", "개": "gae", "배": "bae", "세": "se", "네": "ne"},
+      "trap": "ㅖ undoshdan keyin koʻpincha oddiy “e” kabi eshitiladi: 시계 — shi-ge."
+    }
+  ],
+  "words": [
+    {"id": "uyu", "ko": "우유", "uz": "sut", "read": "u-yu"},
+    {"id": "yeoja", "ko": "여자", "uz": "ayol", "read": "yeo-ja"},
+    {"id": "yori", "ko": "요리", "uz": "ovqat pishirish; taom", "read": "yo-ri"},
+    {"id": "gae", "ko": "개", "uz": "it", "read": "gae"},
+    {"id": "bae", "ko": "배", "uz": "nok", "read": "bae", "note": "Bu soʻzning “qorin” va “kema” degan maʼnolari ham bor."},
+    {"id": "sigye", "ko": "시계", "uz": "soat (buyum)", "read": "si-gye"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "야", "options": ["아", "야", "여"]},
+    {"type": "listen", "ko": "요", "options": ["요", "유", "오"]},
+    {"type": "listen", "ko": "여자", "options": ["야자", "여자", "요리"]},
+    {"type": "choice", "prompt": "Qaysi biri “yu” deb oʻqiladi?", "options": ["유", "우", "요"], "answer": 0},
+    {"type": "choice", "prompt": "Qaysi ikki harf deyarli bir xil eshitiladi?", "options": ["ㅏ va ㅑ", "ㅐ va ㅔ", "ㅗ va ㅜ"], "answer": 1},
+    {"type": "choice", "prompt": "우유", "options": ["sut", "suv", "soat"], "answer": 0},
+    {"type": "choice", "prompt": "“it” koreyschada qanday boʻladi?", "options": ["배", "시계", "개"], "answer": 2}
+  ]
+}

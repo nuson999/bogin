@@ -49,8 +49,9 @@ class MarkedText extends StatelessWidget {
 }
 
 class SpeakButton extends StatelessWidget {
-  const SpeakButton(this.ko, {super.key});
+  const SpeakButton(this.ko, {super.key, this.large = false});
   final String ko;
+  final bool large;
 
   @override
   Widget build(BuildContext context) {
@@ -59,6 +60,7 @@ class SpeakButton extends StatelessWidget {
     return IconButton(
       tooltip: 'Tinglash',
       color: Tones.primary,
+      iconSize: large ? 56 : null,
       onPressed: () => speaker.say(ko),
       icon: const Icon(Icons.volume_up_outlined),
     );

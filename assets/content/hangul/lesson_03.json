@@ -1,0 +1,43 @@
+{
+  "id": "h-03",
+  "level": "Hangul",
+  "number": 3,
+  "title": "Yana toʻrtta undosh",
+  "titleKo": "ㅂ ㅅ ㅈ ㅎ",
+  "goal": "ㅂ, ㅅ, ㅈ, ㅎ harflarini va oila aʼzolarini bildiradigan ikkita soʻzni oʻrganasiz.",
+  "letters": [
+    {
+      "title": "ㅂ ㅅ ㅈ ㅎ",
+      "body": "Bu toʻrt undosh bilan juda koʻp soʻzni oʻqiy olasiz.",
+      "letters": [
+        {"id": "b", "ko": "ㅂ", "say": "바", "read": "ba", "uz": "“P” bilan “b” oʻrtasidagi tovush. Soʻz boshida “p”ga, ikki unli orasida “b”ga yaqin."},
+        {"id": "s", "ko": "ㅅ", "say": "사", "read": "sa", "uz": "“S” kabi. ㅣ oldida “sh”ga yaqin: 시."},
+        {"id": "j", "ko": "ㅈ", "say": "자", "read": "ja", "uz": "“Ch” bilan “j” oʻrtasidagi tovush. Soʻz boshida “ch”ga, ikki unli orasida “j”ga yaqin."},
+        {"id": "h", "ko": "ㅎ", "say": "하", "read": "ha", "uz": "“Hamma” soʻzidagi yumshoq “h” kabi, “x” emas."}
+      ]
+    },
+    {
+      "title": "Boʻgʻin yigʻamiz",
+      "body": "Avval oʻzingiz oʻqing, keyin bosib tinglang.",
+      "practice": {"비": "bi", "부": "bu", "버": "beo", "소": "so", "시": "si", "스": "seu", "주": "ju", "지": "ji", "저": "jeo", "호": "ho", "허": "heo", "후": "hu"},
+      "trap": "ㅎ hech qachon “xona” soʻzidagi “x” kabi qattiq aytilmaydi."
+    }
+  ],
+  "words": [
+    {"id": "abeoji", "ko": "아버지", "uz": "ota", "read": "a-beo-ji"},
+    {"id": "eomeoni", "ko": "어머니", "uz": "ona", "read": "eo-meo-ni"},
+    {"id": "bada", "ko": "바다", "uz": "dengiz", "read": "ba-da"},
+    {"id": "baji", "ko": "바지", "uz": "shim", "read": "ba-ji"},
+    {"id": "moja", "ko": "모자", "uz": "bosh kiyim", "read": "mo-ja"},
+    {"id": "gasu", "ko": "가수", "uz": "xonanda", "read": "ga-su"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "바", "options": ["바", "마", "하"]},
+    {"type": "listen", "ko": "시", "options": ["지", "비", "시"]},
+    {"type": "listen", "ko": "바지", "options": ["바다", "바지", "모자"]},
+    {"type": "choice", "prompt": "ㅎ + ㅗ = ?", "options": ["호", "하", "보"], "answer": 0},
+    {"type": "choice", "prompt": "ㅈ + ㅓ = ?", "options": ["서", "조", "저"], "answer": 2},
+    {"type": "choice", "prompt": "어머니", "options": ["ota", "ona", "bola"], "answer": 1},
+    {"type": "choice", "prompt": "바다", "options": ["dengiz", "shim", "daraxt"], "answer": 0}
+  ]
+}

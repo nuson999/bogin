@@ -1,4 +1,4 @@
-# Records Korean audio for the lessons. Start it by hand, then commit the artifact.
+# Records missing Korean audio. Start it by hand, then see tool/get_audio.sh.
 name: audio
 on:
   workflow_dispatch:
@@ -7,7 +7,11 @@ permissions:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -20,15 +24,14 @@ jobs:
           uv pip install --system -q torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
           uv pip install --system -q "setuptools<70" "numpy<2" git+https://github.com/myshell-ai/MeloTTS.git@209145371cff8fc3bd60d7be902ea69cbdb7965a python-mecab-ko
           python -m unidic download
-      - run: python tool/make_audio.py
-      - name: Transcribe as a check
-        run: |
-          uv venv -q /tmp/asr && uv pip install -q --python /tmp/asr/bin/python faster-whisper requests
-          /tmp/asr/bin/python tool/make_audio.py --check
-          cat audio_report.md >> "$GITHUB_STEP_SUMMARY"
+      - run: touch /tmp/start
+      - run: python tool/make_audio.py --shard ${{ matrix.shard }}/8
+      - run: |
+          mkdir -p out/audio out/report
+          find assets/audio -name '*.ogg' -newer /tmp/start -exec cp {} out/audio/ \;
+          cp audio_report/*.json out/report/ 2>/dev/null || true
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: audio
-          path: |
-            assets/audio
-            audio_report.md
+          name: audio-${{ matrix.shard }}
+          path: out
+          if-no-files-found: ignore

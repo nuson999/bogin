@@ -101,6 +101,17 @@ class _ReviewPageState extends State<ReviewPage> {
     return [
       const SizedBox(height: 24),
       ...switch (card.kind) {
+        CardKind.letter => [
+          Text('Buni qanday oʻqiymiz?', style: hint),
+          const SizedBox(height: 12),
+          Text(card.ko.plain, style: ko.copyWith(fontSize: 56)),
+          if (_open) ...[
+            const Divider(height: 40, color: Tones.line),
+            Text(card.uz, style: t.headlineMedium),
+            SpeakButton(card.ko.plain),
+            Text(card.note!, style: t.bodyLarge),
+          ],
+        ],
         CardKind.word => [
           Text('Bu nima degani?', style: hint),
           const SizedBox(height: 12),

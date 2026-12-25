@@ -19,6 +19,15 @@ extension RoleTone on Role {
     Role.copula => const Color(0xFFAD2E4B),
     Role.topic => const Color(0xFF2456B8),
     Role.question => const Color(0xFF8A5300),
+    Role.subject => const Color(0xFF6B3FA0),
+    Role.object => const Color(0xFF2B6E1F),
+    Role.place => const Color(0xFF00707A),
+    Role.tense => const Color(0xFFC2410C),
+    Role.negation => const Color(0xFF5F5F00),
+    Role.join => const Color(0xFF9C2C86),
+    Role.wish => const Color(0xFF1F4E9E),
+    Role.request => const Color(0xFF7A3B12),
+    Role.counter => const Color(0xFF475569),
   };
 }
 

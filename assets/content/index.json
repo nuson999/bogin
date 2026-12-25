@@ -1,1 +1,13 @@
-{"lessons": ["a1/lesson_01.json"]}
+{
+  "lessons": [
+    "hangul/lesson_01.json",
+    "hangul/lesson_02.json",
+    "hangul/lesson_03.json",
+    "hangul/lesson_04.json",
+    "hangul/lesson_05.json",
+    "hangul/lesson_06.json",
+    "hangul/lesson_07.json",
+    "hangul/lesson_08.json",
+    "a1/lesson_01.json"
+  ]
+}

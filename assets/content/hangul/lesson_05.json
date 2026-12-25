@@ -1,0 +1,39 @@
+{
+  "id": "h-05",
+  "level": "Hangul",
+  "number": 5,
+  "title": "Havo bilan aytiladigan undoshlar",
+  "titleKo": "ㅋ ㅌ ㅍ ㅊ",
+  "goal": "Oʻzbekcha “k”, “t”, “p”, “ch”ga eng yaqin undoshlarni oʻrganasiz.",
+  "letters": [
+    {
+      "title": "ㅋ ㅌ ㅍ ㅊ",
+      "body": "Bu undoshlarni aytganda ogʻizdan kuchli havo chiqadi. Kaftingizni ogʻzingizga yaqin tutsangiz, havoni sezasiz. Koʻpchiligi tanish harfga chiziq qoʻshib yasalgan: ㄱ — ㅋ, ㄷ — ㅌ, ㅈ — ㅊ.",
+      "letters": [
+        {"id": "k", "ko": "ㅋ", "say": "카", "read": "ka", "uz": "“Kitob” soʻzidagi “k” kabi, havo kuchliroq chiqadi."},
+        {"id": "t", "ko": "ㅌ", "say": "타", "read": "ta", "uz": "“Tosh” soʻzidagi “t” kabi, havo kuchliroq chiqadi."},
+        {"id": "p", "ko": "ㅍ", "say": "파", "read": "pa", "uz": "“Poyezd” soʻzidagi “p” kabi, havo kuchliroq chiqadi. “F” emas."},
+        {"id": "ch", "ko": "ㅊ", "say": "차", "read": "cha", "uz": "“Choy” soʻzidagi “ch” kabi, havo kuchliroq chiqadi."}
+      ],
+      "practice": {"키": "ki", "커": "keo", "쿠": "ku", "토": "to", "티": "ti", "투": "tu", "포": "po", "피": "pi", "푸": "pu", "치": "chi", "초": "cho", "추": "chu"},
+      "trap": "Koreys tilida “f” tovushi yoʻq. Chet soʻzlardagi “f” ㅍ bilan yoziladi va “p” deb oʻqiladi."
+    }
+  ],
+  "words": [
+    {"id": "ko", "ko": "코", "uz": "burun", "read": "ko"},
+    {"id": "podo", "ko": "포도", "uz": "uzum", "read": "po-do"},
+    {"id": "tomato", "ko": "토마토", "uz": "pomidor", "read": "to-ma-to"},
+    {"id": "gicha", "ko": "기차", "uz": "poyezd", "read": "gi-cha"},
+    {"id": "chima", "ko": "치마", "uz": "yubka", "read": "chi-ma"},
+    {"id": "kamera", "ko": "카메라", "uz": "kamera", "read": "ka-me-ra"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "카", "options": ["가", "카", "하"]},
+    {"type": "listen", "ko": "토", "options": ["도", "코", "토"]},
+    {"type": "listen", "ko": "치마", "options": ["치마", "지마", "키마"]},
+    {"type": "listen", "ko": "포도", "options": ["보도", "포도", "코도"]},
+    {"type": "choice", "prompt": "ㅍ + ㅣ = ?", "options": ["비", "티", "피"], "answer": 2},
+    {"type": "choice", "prompt": "기차", "options": ["uzum", "poyezd", "burun"], "answer": 1},
+    {"type": "choice", "prompt": "“uzum” koreyschada qanday boʻladi?", "options": ["포도", "토마토", "치마"], "answer": 0}
+  ]
+}

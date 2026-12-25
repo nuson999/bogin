@@ -1,0 +1,48 @@
+{
+  "id": "h-07",
+  "level": "Hangul",
+  "number": 7,
+  "title": "Qoʻshma unlilar",
+  "titleKo": "ㅘ ㅝ ㅟ ㅢ ㅙ ㅚ ㅞ",
+  "goal": "Ikki unlidan tuzilgan unlilarni oʻqiysiz.",
+  "letters": [
+    {
+      "title": "ㅘ ㅝ ㅟ",
+      "body": "ㅗ yoki ㅜ boshqa unli bilan birlashsa, boshida “v”ga oʻxshash tovush chiqadi. “Qovun” soʻzidagi “v” kabi: lablar yumaloqlanadi, tish labga tegmaydi.",
+      "letters": [
+        {"id": "wa", "ko": "ㅘ", "say": "와", "read": "wa", "uz": "ㅗ + ㅏ, bitta boʻgʻin qilib aytiladi."},
+        {"id": "wo", "ko": "ㅝ", "say": "워", "read": "wo", "uz": "ㅜ + ㅓ, bitta boʻgʻin qilib aytiladi."},
+        {"id": "wi", "ko": "ㅟ", "say": "위", "read": "wi", "uz": "ㅜ + ㅣ, bitta boʻgʻin qilib aytiladi."}
+      ]
+    },
+    {
+      "title": "ㅙ ㅚ ㅞ va ㅢ",
+      "body": "ㅙ, ㅚ va ㅞ uch xil yoziladi, lekin hozirgi nutqda deyarli bir xil — “ve” kabi eshitiladi.",
+      "letters": [
+        {"id": "wae", "ko": "ㅙ", "say": "왜", "read": "wae", "uz": "“Ve”ga yaqin, lablar yumaloq boshlanadi."},
+        {"id": "oe", "ko": "ㅚ", "say": "외", "read": "oe", "uz": "Bu ham “ve”ga yaqin."},
+        {"id": "we", "ko": "ㅞ", "say": "웨", "read": "we", "uz": "Bu ham “ve”ga yaqin. Kam uchraydi."},
+        {"id": "ui", "ko": "ㅢ", "say": "의", "read": "ui", "uz": "ㅡ dan ㅣ ga tez oʻtiladi. Soʻz boshida boʻlmasa, koʻpincha “i” deb oʻqiladi."}
+      ],
+      "practice": {"과": "gwa", "화": "hwa", "뭐": "mwo", "줘": "jwo", "쥐": "jwi", "뒤": "dwi", "돼": "dwae", "회": "hoe"},
+      "trap": "ㅚ ni “oi” deb oʻqimang: u bitta tovush, “ve”ga yaqin."
+    }
+  ],
+  "words": [
+    {"id": "gwaja", "ko": "과자", "uz": "pechenye, shirinlik", "read": "gwa-ja"},
+    {"id": "uija", "ko": "의자", "uz": "stul", "read": "ui-ja"},
+    {"id": "gwi", "ko": "귀", "uz": "quloq", "read": "gwi"},
+    {"id": "dwaeji", "ko": "돼지", "uz": "choʻchqa", "read": "dwae-ji"},
+    {"id": "gawi", "ko": "가위", "uz": "qaychi", "read": "ga-wi"},
+    {"id": "syawo", "ko": "샤워", "uz": "dush qabul qilish", "read": "sya-wo"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "와", "options": ["와", "워", "위"]},
+    {"type": "listen", "ko": "위", "options": ["의", "위", "왜"]},
+    {"type": "listen", "ko": "과자", "options": ["과자", "가자", "의자"]},
+    {"type": "choice", "prompt": "ㅜ + ㅓ = ?", "options": ["ㅘ", "ㅟ", "ㅝ"], "answer": 2},
+    {"type": "choice", "prompt": "ㅚ qaysi tovushga yaqin?", "options": ["“oi”", "“ve”", "“va”"], "answer": 1},
+    {"type": "choice", "prompt": "의자", "options": ["stul", "quloq", "qaychi"], "answer": 0},
+    {"type": "choice", "prompt": "귀", "options": ["burun", "quloq", "yelka"], "answer": 1}
+  ]
+}

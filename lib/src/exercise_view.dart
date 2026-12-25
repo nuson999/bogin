@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'app.dart';
 import 'content.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -18,10 +19,13 @@ class _ExerciseViewState extends State<ExerciseView> {
   int? _picked;
   final List<int> _order = [];
   bool _checked = false;
+  bool _played = false;
   final _verdictKey = GlobalKey();
 
   late final List<String> _options = switch (exercise) {
-    ChoiceExercise(:final options) || ClozeExercise(:final options) => options,
+    ChoiceExercise(:final options) ||
+    ClozeExercise(:final options) ||
+    ListenExercise(:final options) => options,
     OrderExercise(:final tiles, :final extra) => [
       ...tiles,
       ...extra,
@@ -35,13 +39,24 @@ class _ExerciseViewState extends State<ExerciseView> {
     ChoiceExercise(:final options, :final answer) => options[answer],
     ClozeExercise(:final ko) => ko.plain,
     OrderExercise(:final tiles) => tiles.join(' '),
+    ListenExercise(:final ko) => ko,
   };
 
   bool get _correct => switch (exercise) {
     ChoiceExercise(:final answer) => _picked == answer,
     ClozeExercise(:final answer) => _options[_picked!] == answer,
+    ListenExercise(:final ko) => _options[_picked!] == ko,
     OrderExercise() => _order.map((i) => _options[i]).join(' ') == _answer,
   };
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (exercise case ListenExercise(:final ko) when !_played) {
+      _played = true;
+      AppScope.speakerOf(context).say(ko);
+    }
+  }
 
   /// With large text the verdict can land below the fold, so bring it into view.
   void _check() {
@@ -89,6 +104,11 @@ class _ExerciseViewState extends State<ExerciseView> {
             Text('Koreyscha gap tuzing', style: _hint(t)),
             const SizedBox(height: 12),
             Text(uz, style: t.headlineMedium),
+          ],
+          ListenExercise(:final ko) => [
+            Text('Tinglang va tanlang', style: _hint(t)),
+            const SizedBox(height: 12),
+            SpeakButton(ko, large: true),
           ],
         },
         const SizedBox(height: 24),

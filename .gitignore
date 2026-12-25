@@ -52,4 +52,4 @@ app.*.map.json
 *.keystore
 key.properties
 __pycache__/
-/audio_report.md
+/audio_report/

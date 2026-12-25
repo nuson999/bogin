@@ -1,0 +1,43 @@
+{
+  "id": "h-02",
+  "level": "Hangul",
+  "number": 2,
+  "title": "Birinchi undoshlar",
+  "titleKo": "ㄱ ㄴ ㄷ ㄹ ㅁ",
+  "goal": "Beshta undoshni oʻrganasiz va birinchi soʻzlarni oʻqiysiz.",
+  "letters": [
+    {
+      "title": "ㄱ ㄴ ㄷ ㄹ ㅁ",
+      "body": "Endi oʻqilmaydigan ㅇ oʻrniga boshqa undoshlarni qoʻyamiz: ㄱ + ㅏ = 가, ㄱ + ㅗ = 고.",
+      "letters": [
+        {"id": "g", "ko": "ㄱ", "say": "가", "read": "ga", "uz": "“K” bilan “g” oʻrtasidagi tovush. Soʻz boshida “k”ga, ikki unli orasida “g”ga yaqin."},
+        {"id": "n", "ko": "ㄴ", "say": "나", "read": "na", "uz": "“N” kabi."},
+        {"id": "d", "ko": "ㄷ", "say": "다", "read": "da", "uz": "“T” bilan “d” oʻrtasidagi tovush. Soʻz boshida “t”ga, ikki unli orasida “d”ga yaqin."},
+        {"id": "r", "ko": "ㄹ", "say": "라", "read": "ra", "uz": "Ikki unli orasida “r” kabi, lekin til tanglayga faqat bir marta tegadi."},
+        {"id": "m", "ko": "ㅁ", "say": "마", "read": "ma", "uz": "“M” kabi."}
+      ]
+    },
+    {
+      "title": "Boʻgʻin yigʻamiz",
+      "body": "Undoshni toping, keyin unlini qoʻshing. Unli oʻngda ham, tagda ham boʻlishi mumkin.",
+      "practice": {"고": "go", "기": "gi", "거": "geo", "너": "neo", "누": "nu", "노": "no", "두": "du", "도": "do", "리": "ri", "로": "ro", "모": "mo", "무": "mu"},
+      "trap": "Soʻz boshidagi ㄱ va ㄷ sof “g” va “d” emas, lekin oʻzbekcha “k” va “t” kabi kuchli havo bilan ham aytilmaydi. Tinglang va takrorlang."
+    }
+  ],
+  "words": [
+    {"id": "namu", "ko": "나무", "uz": "daraxt", "read": "na-mu"},
+    {"id": "nara", "ko": "나라", "uz": "mamlakat, davlat", "read": "na-ra"},
+    {"id": "gogi", "ko": "고기", "uz": "goʻsht", "read": "go-gi"},
+    {"id": "meori", "ko": "머리", "uz": "bosh; soch", "read": "meo-ri"},
+    {"id": "dari", "ko": "다리", "uz": "oyoq; koʻprik", "read": "da-ri", "note": "Bitta yozuv, ikki xil soʻz. Qaysi biri ekani gapdan bilinadi."}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "나", "options": ["다", "나", "라"]},
+    {"type": "listen", "ko": "고", "options": ["거", "도", "고"]},
+    {"type": "listen", "ko": "머리", "options": ["머리", "모리", "나라"]},
+    {"type": "choice", "prompt": "ㄷ + ㅗ = ?", "options": ["두", "도", "다"], "answer": 1},
+    {"type": "choice", "prompt": "ㅁ + ㅜ = ?", "options": ["무", "모", "누"], "answer": 0},
+    {"type": "choice", "prompt": "나무", "options": ["mamlakat", "goʻsht", "daraxt"], "answer": 2},
+    {"type": "choice", "prompt": "“gogi” qanday yoziladi?", "options": ["고기", "거기", "고리"], "answer": 0}
+  ]
+}

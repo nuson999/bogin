@@ -1,0 +1,44 @@
+{
+  "id": "h-06",
+  "level": "Hangul",
+  "number": 6,
+  "title": "Qoʻshaloq undoshlar",
+  "titleKo": "ㄲ ㄸ ㅃ ㅆ ㅉ",
+  "goal": "Oddiy, havoli va qoʻshaloq undoshlarni farqlaysiz.",
+  "letters": [
+    {
+      "title": "ㄲ ㄸ ㅃ ㅆ ㅉ",
+      "body": "Bu harflar bir xil ikki harfdan tuzilgan. Ularni aytganda tomoq taranglashadi va havo deyarli chiqmaydi. “Ikki” soʻzidagi “kk” va “katta” soʻzidagi “tt”ni eslang: til yoki lab bir lahza ushlab turiladi, keyin keskin ochiladi.",
+      "letters": [
+        {"id": "kk", "ko": "ㄲ", "say": "까", "read": "kka", "uz": "Taranglashgan “k”: havo chiqmaydi."},
+        {"id": "tt", "ko": "ㄸ", "say": "따", "read": "tta", "uz": "Taranglashgan “t”: havo chiqmaydi."},
+        {"id": "pp", "ko": "ㅃ", "say": "빠", "read": "ppa", "uz": "Taranglashgan “p”: havo chiqmaydi."},
+        {"id": "ss", "ko": "ㅆ", "say": "싸", "read": "ssa", "uz": "Taranglashgan, kuchli “s”."},
+        {"id": "jj", "ko": "ㅉ", "say": "짜", "read": "jja", "uz": "Taranglashgan “ch”: havo chiqmaydi."}
+      ]
+    },
+    {
+      "title": "Uch xil tovush",
+      "body": "Har qatorda uchta boʻgʻin bor: oddiy, havoli, qoʻshaloq. Ularni ketma-ket tinglab, farqini toping.",
+      "practice": {"가": "ga", "카": "ka", "까": "kka", "다": "da", "타": "ta", "따": "tta", "바": "ba", "파": "pa", "빠": "ppa", "자": "ja", "차": "cha", "짜": "jja"},
+      "trap": "Bu farq maʼnoni oʻzgartiradi. Boshida qiyin tuyulishi tabiiy, quloq asta-sekin oʻrganadi."
+    }
+  ],
+  "words": [
+    {"id": "appa", "ko": "아빠", "uz": "dada", "read": "a-ppa", "note": "아버지 — “ota”, 아빠 — uyda aytiladigan iliqroq soʻz."},
+    {"id": "oppa", "ko": "오빠", "uz": "aka", "read": "o-ppa", "note": "Buni faqat qizlar va ayollar aytadi."},
+    {"id": "tokki", "ko": "토끼", "uz": "quyon", "read": "to-kki"},
+    {"id": "kkori", "ko": "꼬리", "uz": "dum", "read": "kko-ri"},
+    {"id": "eokkae", "ko": "어깨", "uz": "yelka", "read": "eo-kkae"},
+    {"id": "ppuri", "ko": "뿌리", "uz": "ildiz", "read": "ppu-ri"}
+  ],
+  "exercises": [
+    {"type": "listen", "ko": "까", "options": ["가", "까", "카"]},
+    {"type": "listen", "ko": "빠", "options": ["빠", "파", "바"]},
+    {"type": "listen", "ko": "토끼", "options": ["도끼", "토기", "토끼"]},
+    {"type": "listen", "ko": "오빠", "options": ["오빠", "아빠", "오바"]},
+    {"type": "choice", "prompt": "Qaysi harf havosiz, taranglik bilan aytiladi?", "options": ["ㅌ", "ㄸ", "ㅎ"], "answer": 1},
+    {"type": "choice", "prompt": "꼬리", "options": ["quyon", "yelka", "dum"], "answer": 2},
+    {"type": "choice", "prompt": "“dada” koreyschada qanday boʻladi?", "options": ["아빠", "오빠", "어깨"], "answer": 0}
+  ]
+}
