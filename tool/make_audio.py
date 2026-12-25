@@ -88,9 +88,9 @@ def record(texts: list[str], shard: int) -> None:
             for _ in range(4):
                 yield say(line, "M1" if text in male else "F1", 0.9)
             return
-        for voice, speed in (("F1", 0.9), ("F1", 0.8), ("F2", 0.9), ("F1", 1.0),
-                             ("F5", 0.9), ("M1", 0.9), ("F2", 0.8), ("M2", 0.9)):
-            yield say(line, voice, speed)
+        for speed in (0.8, 0.9, 0.7):
+            for voice in ("F1", "F1", "F2", "F5", "M1", "M2"):
+                yield say(line, voice, speed)
         # Last resort: a word said in a list is sometimes clearer than alone.
         for voice in ("F1", "F2", "M1"):
             x = say(f"{line[:-1]}, {line[:-1]}, {line}", voice, 0.9)
@@ -118,8 +118,17 @@ def record(texts: list[str], shard: int) -> None:
                 ok = key(hangul(heard)) == key(hangul(text))
                 score = 1.0 if ok else -1.0
             else:
-                place, score, heard = judge.rank(y, text)
-                ok = place == 1 and score >= 0.3
+                # A whole word can simply be transcribed; the ranking undervalues
+                # common words. A lone syllable needs the ranking.
+                heard = judge.hear(y) if len(hangul(text)) > 1 else ""
+                ok = bool(heard) and key(hangul(heard)) == key(hangul(text))
+                score = 9.0
+                if not ok:
+                    place, score, best_match = judge.rank(y, text)
+                    ok = place == 1 and score >= 0.3
+                    heard = f"{heard} / {best_match}"
+            if len(x) / rate < 0.12 + 0.09 * len(hangul(text)):
+                ok, score = False, score - 20  # cut short
             up = rise(x) if yes_no else 1.0
             if yes_no and up < 1.15:
                 ok, score = False, score - 3

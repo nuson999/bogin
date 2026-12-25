@@ -46,9 +46,9 @@
       "body": "도 otga qoʻshilib yoziladi va “ham” degan maʼnoni beradi. Undosh yoki unlidan keyin oʻzgarmaydi.",
       "examples": [
         {"id": "ex5", "ko": "저{도|join} 학생이에요.", "uz": "Men {ham|join} talabaman."},
-        {"id": "ex6", "ko": "이거{도|join} 가방이에요.", "uz": "Bu {ham|join} sumka."}
+        {"id": "ex6", "ko": "이것{도|join} 가방이에요.", "uz": "Bu {ham|join} sumka."}
       ],
-      "trap": "도 kelsa, 은/는 tushib qoladi: 저는도 emas, 저도."
+      "trap": "도 kelsa, 은/는 tushib qoladi: 저는도 emas, 저도. 이거 va 저거 esa 도 oldida 이것, 저것 boʻladi: 이것도, 저것도."
     }
   ],
   "dialogue": {
@@ -56,7 +56,7 @@
     "lines": [
       {"who": "민준", "ko": "이거{는|topic} 뭐{예요|copula}?", "uz": "Bu nima?"},
       {"who": "말리카", "ko": "그거{는|topic} 우산{이에요|copula}.", "uz": "Bu — soyabon."},
-      {"who": "민준", "ko": "저거{도|join} 우산이에요?", "uz": "Anavi {ham|join} soyabonmi?"},
+      {"who": "민준", "ko": "저것{도|join} 우산이에요?", "uz": "Anavi {ham|join} soyabonmi?"},
       {"who": "말리카", "ko": "아니요, 우산{이|subject} {아니에요|negation}. 제 가방이에요.", "uz": "Yoʻq, soyabon {emas|negation}. Mening sumkam."},
       {"who": "민준", "ko": "이거는 누구 휴대폰이에요?", "uz": "Bu kimning telefoni?"},
       {"who": "말리카", "ko": "선생님 휴대폰이에요.", "uz": "Oʻqituvchining telefoni."}
@@ -68,7 +68,7 @@
     {"type": "choice", "prompt": "Narsa suhbatdoshingizning yonida. Qaysi soʻzni aytasiz?", "options": ["이거", "그거", "저거"], "answer": 1},
     {"type": "cloze", "ko": "저는 학생{이|subject} 아니에요.", "uz": "Men talaba emasman.", "options": ["가", "이"], "why": "학생 undosh (ㅇ) bilan tugaydi, shuning uchun 이."},
     {"type": "cloze", "ko": "저는 의사{가|subject} 아니에요.", "uz": "Men shifokor emasman.", "options": ["가", "이"], "why": "의사 unli bilan tugaydi, shuning uchun 가."},
-    {"type": "cloze", "ko": "이거{도|join} 책이에요.", "uz": "Bu ham kitob.", "options": ["는", "도"], "why": "“Ham” — 도."},
+    {"type": "cloze", "ko": "이것{도|join} 책이에요.", "uz": "Bu ham kitob.", "options": ["는", "도"], "why": "“Ham” — 도."},
     {"type": "order", "uz": "Bu mening sumkam.", "tiles": ["이거는", "제", "가방이에요"], "extra": ["누구"]},
     {"type": "order", "uz": "Men ham talabaman.", "tiles": ["저도", "학생이에요"], "extra": ["저는"], "why": "도 kelganda 는 tushib qoladi."},
     {"type": "choice", "prompt": "“Bu nima?” degan savolni toping.", "options": ["이거는 뭐예요?", "이거는 누구예요?", "이거는 책이에요?"], "answer": 0}
