@@ -18,11 +18,24 @@ Korean course for Uzbek speakers (Flutter, Android, offline). Decisions the owne
 - Every lesson stands alone for learners who skip Hangul: a 1A lesson uses only words from 1A lessons up
   to it, or explains them in its notes.
 - Never change or remove a card id listed in `test/released_card_ids.txt`: learners' memory hangs on it.
-- After changing Korean text: run the `audio` workflow, read its report, commit the artifact.
+- After changing Korean text: run the `audio` workflow, collect it with
+  `sh tool/get_audio.sh <run id>` and read the list it prints. Remove clips only with
+  `python tool/make_audio.py --manifest`.
 - After adding words: `python tool/fetch_ru.py`, and read what it prints (homographs).
 - Uzbek letters are oʻ gʻ (U+02BB) and ʼ (U+02BC). A test enforces it.
 
 ## Code
-- Before a push: `dart format lib test`, `flutter analyze`, `flutter test`.
+- Before a push: `dart format lib test`, `flutter analyze`, `flutter test`. Chain the push with `&&` so
+  a failure stops it. Parse a changed workflow file as YAML first.
 - No network calls, accounts, tracking or ads. The app has no INTERNET permission.
 - Never commit keys. Signing lives in GitHub secrets, made by the owner with `tool/make_key.ps1`.
+
+## Self-improvement loop
+- **Start:** read [docs/LESSONS.md](docs/LESSONS.md).
+- **Before the final reply:** for whatever went wrong or cost a retry, add a lesson and encode it as
+  low as it fits: code, then a test, then a line here. Prune stale rules.
+- Log each improvement in [docs/RSI_LOG.md](docs/RSI_LOG.md) and name the changes in the final reply, so
+  the owner can veto them. Both files are public: keep them impersonal.
+- **Fitness:** recordings that pass the check in `tool/judge.py`, and real errors found per blind review.
+  Never loosen a check to raise either.
+- The loop never weakens the copyright, privacy, signing or approval rules above.
