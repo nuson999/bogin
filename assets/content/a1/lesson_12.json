@@ -9,7 +9,7 @@
     {"id": "jihacheol", "ko": "지하철", "uz": "metro"},
     {"id": "beoseu", "ko": "버스", "uz": "avtobus"},
     {"id": "taeksi", "ko": "택시", "uz": "taksi"},
-    {"id": "yeok", "ko": "역", "uz": "bekat (metro, poyezd)", "homograph": "2"},
+    {"id": "yeok", "ko": "역", "uz": "bekat (metro, poyezd)"},
     {"id": "oreunjjok", "ko": "오른쪽", "uz": "oʻng tomon"},
     {"id": "oenjjok", "ko": "왼쪽", "uz": "chap tomon"},
     {"id": "ap", "ko": "앞", "uz": "old, oldi", "note": "학교 앞 — maktab oldi."},

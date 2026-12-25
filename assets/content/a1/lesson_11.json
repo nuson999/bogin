@@ -12,12 +12,12 @@
     {"id": "yuhak", "ko": "유학", "uz": "chet elda oʻqish"},
     {"id": "daehakgyo", "ko": "대학교", "uz": "universitet"},
     {"id": "banghak", "ko": "방학", "uz": "taʼtil"},
-    {"id": "siheom", "ko": "시험", "uz": "imtihon", "homograph": "1"},
+    {"id": "siheom", "ko": "시험", "uz": "imtihon"},
     {"id": "bihaenggi", "ko": "비행기", "uz": "samolyot"},
-    {"id": "tada", "ko": "타다", "uz": "minmoq, transportga chiqmoq", "homograph": "2", "note": "버스를 타요 — avtobusga chiqaman."},
+    {"id": "tada", "ko": "타다", "uz": "minmoq, transportga chiqmoq", "note": "버스를 타요 — avtobusga chiqaman."},
     {"id": "wae", "ko": "왜", "uz": "nega"},
-    {"id": "kkok", "ko": "꼭", "uz": "albatta", "homograph": "2"},
-    {"id": "doeda", "ko": "되다", "uz": "boʻlmoq", "homograph": "1", "note": "의사가 되다 — shifokor boʻlmoq. Oldidan 이/가 keladi."}
+    {"id": "kkok", "ko": "꼭", "uz": "albatta"},
+    {"id": "doeda", "ko": "되다", "uz": "boʻlmoq", "note": "의사가 되다 — shifokor boʻlmoq. Oldidan 이/가 keladi."}
   ],
   "grammar": [
     {
@@ -58,7 +58,7 @@
       {"who": "말리카", "ko": "한국에 {갈 거예요|tense}.", "uz": "Koreyaga bor{aman|tense}."},
       {"who": "민준", "ko": "왜 한국에 가요? 여행하{러|wish} 가요?", "uz": "Nega Koreyaga borasiz? Sayohat qil{gani|wish}mi?"},
       {"who": "말리카", "ko": "아니요, 한국어를 배우{러|wish} 가요. 내년에 한국 대학교에서 공부하{고 싶어요|wish}.", "uz": "Yoʻq, koreys tilini oʻrgan{gani|wish}. Keyingi yil Koreyadagi universitetda oʻqi{gim keladi|wish}."},
-      {"who": "민준", "ko": "그럼 시험이 있어요?", "uz": "Unda imtihon bormi?"},
+      {"who": "민준", "ko": "시험이 있어요?", "uz": "Imtihon bormi?"},
       {"who": "말리카", "ko": "네, 그래서 매일 공부해요.", "uz": "Ha, shuning uchun har kuni dars qilaman."}
     ],
     "note": "그래서 — “shuning uchun”. 방학에, 내년에 — vaqtga 에 qoʻshiladi, 내일 ga esa qoʻshilmaydi."

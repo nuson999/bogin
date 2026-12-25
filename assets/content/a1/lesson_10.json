@@ -9,15 +9,15 @@
     {"id": "nalssi", "ko": "날씨", "uz": "ob-havo"},
     {"id": "chupda", "ko": "춥다", "uz": "sovuq boʻlmoq", "note": "Havo haqida va “sovqotyapman” maʼnosida aytiladi."},
     {"id": "deopda", "ko": "덥다", "uz": "issiq boʻlmoq", "note": "Havo haqida va “isib ketdim” maʼnosida aytiladi."},
-    {"id": "jota", "ko": "좋다", "uz": "yaxshi boʻlmoq", "homograph": "1", "note": "[조타] deb oʻqiladi."},
+    {"id": "jota", "ko": "좋다", "uz": "yaxshi boʻlmoq", "note": "[조타] deb oʻqiladi."},
     {"id": "keuda", "ko": "크다", "uz": "katta boʻlmoq"},
     {"id": "jakda", "ko": "작다", "uz": "kichik boʻlmoq"},
     {"id": "bissada", "ko": "비싸다", "uz": "qimmat boʻlmoq"},
-    {"id": "ssada", "ko": "싸다", "uz": "arzon boʻlmoq", "homograph": "5"},
+    {"id": "ssada", "ko": "싸다", "uz": "arzon boʻlmoq"},
     {"id": "masitda", "ko": "맛있다", "uz": "mazali boʻlmoq", "note": "[마싣따] deb oʻqiladi."},
     {"id": "manta", "ko": "많다", "uz": "koʻp boʻlmoq", "note": "[만타] deb oʻqiladi. 많아요 — [마나요]."},
     {"id": "aju", "ko": "아주", "uz": "juda"},
-    {"id": "bi", "ko": "비", "uz": "yomgʻir", "homograph": "3", "note": "비가 와요 — yomgʻir yogʻyapti, soʻzma-soʻz “yomgʻir kelyapti”."}
+    {"id": "bi", "ko": "비", "uz": "yomgʻir", "note": "비가 와요 — yomgʻir yogʻyapti, soʻzma-soʻz “yomgʻir kelyapti”."}
   ],
   "grammar": [
     {

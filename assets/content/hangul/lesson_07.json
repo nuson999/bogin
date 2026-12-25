@@ -24,7 +24,7 @@
         {"id": "we", "ko": "ㅞ", "say": "웨", "read": "we", "uz": "Bu ham “ve”ga yaqin. Kam uchraydi."},
         {"id": "ui", "ko": "ㅢ", "say": "의", "read": "ui", "uz": "ㅡ dan ㅣ ga tez oʻtiladi. Soʻz boshida boʻlmasa, koʻpincha “i” deb oʻqiladi."}
       ],
-      "practice": {"과": "gwa", "화": "hwa", "뭐": "mwo", "줘": "jwo", "쥐": "jwi", "뒤": "dwi", "돼": "dwae", "회": "hoe"},
+      "practice": {"화": "hwa", "뭐": "mwo", "줘": "jwo", "쥐": "jwi", "뒤": "dwi", "돼": "dwae", "회": "hoe"},
       "trap": "ㅚ ni “oʻ-i” deb ikkiga boʻlib oʻqimang: u bitta boʻgʻin, “ve”ga yaqin."
     }
   ],

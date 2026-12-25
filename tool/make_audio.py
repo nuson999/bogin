@@ -85,8 +85,8 @@ def record(texts: list[str], shard: int) -> None:
     def takes(text: str):
         line = text if text[-1] in ".?!" else text + "."
         if " " in text:
-            for _ in range(4):
-                yield say(line, "M1" if text in male else "F1", 0.9)
+            for speed in (0.9, 0.9, 0.85, 0.85, 0.8, 0.8, 0.95, 0.95):
+                yield say(line, "M1" if text in male else "F1", speed)
             return
         for speed in (0.8, 0.9, 0.7):
             for voice in ("F1", "F1", "F2", "F5", "M1", "M2"):

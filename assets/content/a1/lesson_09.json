@@ -14,8 +14,8 @@
     {"id": "sanchaek", "ko": "산책하다", "uz": "sayr qilmoq"},
     {"id": "baeuda", "ko": "배우다", "uz": "oʻrganmoq"},
     {"id": "nolda", "ko": "놀다", "uz": "oʻynamoq, vaqtni chogʻ oʻtkazmoq"},
-    {"id": "sajin", "ko": "사진", "uz": "surat, foto", "homograph": "7"},
-    {"id": "jjikda", "ko": "찍다", "uz": "suratga olmoq", "homograph": "2"},
+    {"id": "sajin", "ko": "사진", "uz": "surat, foto"},
+    {"id": "jjikda", "ko": "찍다", "uz": "suratga olmoq"},
     {"id": "geurigo", "ko": "그리고", "uz": "va, keyin", "note": "Ikki gapni bogʻlaydi. Ikki ot orasida esa 하고 keladi."},
     {"id": "jaemi", "ko": "재미있다", "uz": "qiziqarli boʻlmoq"}
   ],

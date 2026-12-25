@@ -5,8 +5,8 @@ Text there is CC BY-SA 2.0 KR, so the output stays in its own file
 
     python tool/fetch_ru.py            # only words that are missing
 
-Read the printed glosses: for a homograph the first entry can be the wrong word.
-Then set "homograph": "3" (the dictionary's entry number) on that lesson word, and
+Read the printed glosses: for a homograph the first entry can be the wrong word,
+so all entries are printed. Then set "homograph": "3" (the dictionary's entry number) on that lesson word, and
 "lemma": "있다" when the lesson shows another form than the dictionary.
 """
 import html
@@ -20,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/content/glosses_ru.json"
+CACHE = ROOT / "build/krdict.json"
 URL = ("https://krdict.korean.go.kr/rus/dicMarinerSearch/search"
        "?nation=rus&nationCode=10&mainSearchWord=")
 
@@ -29,31 +30,40 @@ def lines(page: str) -> list[str]:
     return [" ".join(x.split()) for x in text.split("\n") if x.strip()]
 
 
-def lookup(word: str, homograph: str | None = None) -> str | None:
+def entries(word: str) -> list[list[str]]:
+    """Every entry with exactly this headword: [number, Russian gloss]."""
+    cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
+    if word in cache:
+        return cache[word]
     req = urllib.request.Request(URL + urllib.parse.quote(word),
                                  headers={"User-Agent": "Mozilla/5.0"})
-    for attempt in range(2):
-        try:
-            with urllib.request.urlopen(req, timeout=12) as r:
-                rows = lines(r.read().decode("utf-8"))
-            break
-        except OSError:
-            if attempt == 1:
-                raise
+    with urllib.request.urlopen(req, timeout=25) as r:
+        rows = lines(r.read().decode("utf-8"))
+    out = []
     for i, row in enumerate(rows):
         # An entry is the exact headword, then its number and part of speech.
         head = rows[i + 1:i + 6]
         if row != word or not any(x.startswith("「") for x in head):
             continue
-        if homograph and head[0] != homograph:
-            continue
         # The first Cyrillic line after this label is the gloss.
         if "все условия поиска" not in rows[i:i + 20]:
             continue
         start = rows.index("все условия поиска", i) + 1
-        return next((x for x in rows[start:start + 6]
-                     if re.search(r"[А-Яа-я]", x) and x != "(нет эквивалента)"), None)
-    return None
+        gloss = next((x for x in rows[start:start + 6]
+                      if re.search(r"[А-Яа-я]", x) and x != "(нет эквивалента)"), "")
+        out.append([head[0] if head[0].isdigit() else "", gloss.rstrip(".")])
+    cache[word] = out
+    CACHE.parent.mkdir(exist_ok=True)
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False), "utf-8")
+    time.sleep(3)
+    return out
+
+
+def lookup(word: str, homograph: str | None = None) -> str | None:
+    found = entries(word)
+    if homograph is None and len(found) > 1:
+        print(f"  choose for {word}: " + " | ".join(f"{n} {g}" for n, g in found))
+    return next((g for n, g in found if g and homograph in (None, n)), None)
 
 
 def main() -> None:
@@ -86,7 +96,6 @@ def main() -> None:
             old["glosses"][w] = gloss
             OUT.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n",
                            "utf-8", newline="\n")
-        time.sleep(1)
 
 
 if __name__ == "__main__":

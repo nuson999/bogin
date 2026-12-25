@@ -6,10 +6,10 @@
   "titleKo": "시간이 있어요?",
   "goal": "Nima borligini, nima yoʻqligini va narsa qayerda ekanini aytasiz.",
   "words": [
-    {"id": "itda", "ko": "있어요", "uz": "bor", "lemma": "있다", "homograph": "1", "note": "Lugʻatda 있다 shaklida turadi."},
-    {"id": "eopda", "ko": "없어요", "uz": "yoʻq", "lemma": "없다", "homograph": "1", "note": "있어요 soʻzining aksi. Lugʻatda 없다. “Ha”ning aksi boʻlgan “yoʻq” esa — 아니요."},
+    {"id": "itda", "ko": "있어요", "uz": "bor", "lemma": "있다", "note": "Lugʻatda 있다 shaklida turadi."},
+    {"id": "eopda", "ko": "없어요", "uz": "yoʻq", "lemma": "없다", "note": "있어요 soʻzining aksi. Lugʻatda 없다. “Ha”ning aksi boʻlgan “yoʻq” esa — 아니요."},
     {"id": "sigan", "ko": "시간", "uz": "vaqt"},
-    {"id": "don", "ko": "돈", "uz": "pul", "homograph": "1"},
+    {"id": "don", "ko": "돈", "uz": "pul"},
     {"id": "jip", "ko": "집", "uz": "uy"},
     {"id": "bang", "ko": "방", "uz": "xona"},
     {"id": "chaeksang", "ko": "책상", "uz": "yozuv stoli"},

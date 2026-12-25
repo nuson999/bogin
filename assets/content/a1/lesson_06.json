@@ -8,7 +8,7 @@
   "words": [
     {"id": "doseogwan", "ko": "도서관", "uz": "kutubxona"},
     {"id": "sikdang", "ko": "식당", "uz": "oshxona, restoran", "note": "Ovqatlanish joyi. Uydagi oshxona esa — 부엌."},
-    {"id": "gongwon", "ko": "공원", "uz": "park, bogʻ", "homograph": "1"},
+    {"id": "gongwon", "ko": "공원", "uz": "park, bogʻ"},
     {"id": "hoesa", "ko": "회사", "uz": "kompaniya, ishxona"},
     {"id": "byeongwon", "ko": "병원", "uz": "shifoxona"},
     {"id": "seoul", "ko": "서울", "uz": "Seul"},

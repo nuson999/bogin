@@ -8,13 +8,13 @@
   "words": [
     {"id": "gada", "ko": "가다", "uz": "bormoq"},
     {"id": "oda", "ko": "오다", "uz": "kelmoq"},
-    {"id": "boda", "ko": "보다", "uz": "koʻrmoq", "homograph": "1"},
-    {"id": "meokda", "ko": "먹다", "uz": "yemoq", "homograph": "2"},
+    {"id": "boda", "ko": "보다", "uz": "koʻrmoq"},
+    {"id": "meokda", "ko": "먹다", "uz": "yemoq"},
     {"id": "masida", "ko": "마시다", "uz": "ichmoq"},
     {"id": "jada", "ko": "자다", "uz": "uxlamoq"},
     {"id": "ilda", "ko": "읽다", "uz": "oʻqimoq (kitobni)", "note": "[익따] deb oʻqiladi. 읽어요 esa — [일거요]."},
     {"id": "hakgyo", "ko": "학교", "uz": "maktab; oʻqish joyi", "note": "Talabalar universitetni ham koʻpincha shunday ataydi."},
-    {"id": "sijang", "ko": "시장", "uz": "bozor", "homograph": "4"},
+    {"id": "sijang", "ko": "시장", "uz": "bozor"},
     {"id": "eunhaeng", "ko": "은행", "uz": "bank"},
     {"id": "oneul", "ko": "오늘", "uz": "bugun"},
     {"id": "bap", "ko": "밥", "uz": "ovqat; pishgan guruch"}
