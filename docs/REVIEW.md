@@ -13,6 +13,8 @@ There is no native reviewer yet, so every Uzbek string gets a second, independen
 This lowers the risk but does not replace a native speaker. Say so when asked about quality.
 
 ## Findings worth remembering
+- Cards to review are *takrorlash uchun kartalar*; *takrorlanadigan kartalar* reads as “recurring cards”.
+- Avoid *Boʻgʻinda* at the start of a sentence: it reads as “in the joint”. Say *Boʻgʻin ilovasida*.
 - Verb rules need the ㄹ case: 놀 거예요, 놀러, 노세요, 놀까요. Reviewers found it missing four times.
 - A teacher takes honorific verbs (오세요, 계세요). Until those are taught, use a friend as the subject.
 - Order exercises: Korean allows 숙제를 어제 했어요 beside 어제 숙제를 했어요. List it in `also`.

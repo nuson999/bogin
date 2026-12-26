@@ -126,4 +126,60 @@ void main() {
     }
     expect(await p.exportBackup(), before);
   });
+
+  group('reminder', () {
+    test('is off by default, survives a restart, ignores backups', () async {
+      final storage = MemoryStorage();
+      final p = await open(storage);
+      expect(p.reminderHour, isNull);
+      final off = await p.exportBackup();
+      await p.updateSettings(() => p.reminderHour = 20);
+      expect((await open(storage)).reminderHour, 20);
+      final on = await p.exportBackup();
+
+      await p.importBackup(off);
+      expect(p.reminderHour, 20);
+      final other = await open(MemoryStorage());
+      await other.importBackup(on);
+      expect(other.reminderHour, isNull);
+    });
+
+    test('progress saved before reminders existed still opens', () async {
+      final storage = MemoryStorage();
+      await (await open(storage)).completeLesson(first);
+      final old = jsonDecode((await storage.readStates()).first) as Map;
+      (old['settings'] as Map).remove('reminderHour');
+      final before = MemoryStorage();
+      await before.writeState(jsonEncode(old));
+      final p = await open(before);
+      expect(p.isDone(first), isTrue);
+      expect(p.reminderHour, isNull);
+    });
+
+    test('waits for the moment there is something to review', () async {
+      final p = await open(MemoryStorage());
+      expect(p.waitingFrom, isNull, reason: 'nothing learned yet');
+      await p.completeLesson(first);
+      expect(p.waitingFrom, now, reason: 'new cards wait now');
+
+      // New cards are left over, so work returns at midnight at the latest.
+      await finishDay(p);
+      expect(p.waitingFrom!.isAfter(now), isTrue);
+      expect(p.waitingFrom!.isAfter(DateTime(2027, 1, 5)), isFalse);
+      now = DateTime(2027, 1, 5, 9);
+      await finishDay(p);
+
+      // Everything is learned: silent until the next card falls due.
+      expect(p.studiedCards, first.cards.length);
+      expect(p.waitingFrom, p.nextDue);
+      now = p.waitingFrom!;
+      expect(p.waiting, greaterThan(0));
+
+      await p.updateSettings(() => p.newPerDay = 0);
+      final idle = await open(MemoryStorage());
+      await idle.updateSettings(() => idle.newPerDay = 0);
+      await idle.completeLesson(first);
+      expect(idle.waitingFrom, isNull, reason: 'new cards are turned off');
+    });
+  });
 }

@@ -37,6 +37,9 @@ class Progress extends ChangeNotifier {
   bool showRussian = true;
   int newPerDay = 10;
 
+  /// Hour of the daily reminder; null means off.
+  int? reminderHour;
+
   Future<void> _writes = Future.value();
 
   static Future<Progress> open(
@@ -129,6 +132,18 @@ class Progress extends ChangeNotifier {
     return all.firstOrNull?.toLocal();
   }
 
+  /// From when cards are waiting, or null if none ever will be. The reminder
+  /// stays silent before that.
+  DateTime? get waitingFrom {
+    if (waiting > 0) return _now();
+    final fresh = newPerDay > 0 && _known.any((e) => e.value == null);
+    final now = _now();
+    final tomorrow = DateTime(now.year, now.month, now.day + 1);
+    final due = nextDue;
+    if (!fresh) return due;
+    return due != null && due.isBefore(tomorrow) ? due : tomorrow;
+  }
+
   DateTime? dueOf(String id) => _cards[id]?.due;
 
   Future<void> answer(StudyCard card, fsrs.Rating rating) {
@@ -175,6 +190,7 @@ class Progress extends ChangeNotifier {
       'fourButtons': fourButtons,
       'showRussian': showRussian,
       'newPerDay': newPerDay,
+      'reminderHour': reminderHour,
     },
   };
 
@@ -197,6 +213,7 @@ class Progress extends ChangeNotifier {
     final four = s['fourButtons'] as bool;
     final russian = s['showRussian'] as bool;
     final perDay = (s['newPerDay'] as int).clamp(0, 100);
+    final reminder = (s['reminderHour'] as int?)?.clamp(0, 23);
 
     _lessons
       ..clear()
@@ -209,6 +226,7 @@ class Progress extends ChangeNotifier {
     fourButtons = four;
     showRussian = russian;
     newPerDay = perDay;
+    reminderHour = reminder;
   }
 
   Future<void> _enqueue(Future<void> Function() write) =>
@@ -232,6 +250,8 @@ class Progress extends ChangeNotifier {
   /// nothing if the file is not a valid backup.
   Future<void> importBackup(Uint8List bytes) async {
     final List<String> log;
+    // This phone decides about its own notifications, not the backup.
+    final reminder = reminderHour;
     try {
       final j = jsonDecode(utf8.decode(bytes)) as Map<String, dynamic>;
       if (j['format'] != 'bogin-backup') throw const FormatException('format');
@@ -240,6 +260,7 @@ class Progress extends ChangeNotifier {
     } catch (_) {
       throw BackupFormatException();
     }
+    reminderHour = reminder;
     _unlockNewContent();
     _enqueue(() => _storage.replaceLog(log));
     await _save();

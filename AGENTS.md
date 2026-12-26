@@ -28,6 +28,8 @@ Korean course for Uzbek speakers (Flutter, Android, offline). Decisions the owne
 - Before a push: `dart format lib test`, `flutter analyze`, `flutter test`. Chain the push with `&&` so
   a failure stops it. Parse a changed workflow file as YAML first.
 - No network calls, accounts, tracking or ads. The app has no INTERNET permission.
+- After touching the reminder (`Reminder.kt`, `reminder.dart`), run the `reminder` workflow and look at
+  its pictures: `flutter test` cannot see the Android side.
 - Never commit keys. Signing lives in GitHub secrets, made by the owner with `tool/make_key.ps1`.
 
 ## Self-improvement loop

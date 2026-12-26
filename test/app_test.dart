@@ -2,7 +2,9 @@ import 'package:bogin/src/app.dart';
 import 'package:bogin/src/audio.dart';
 import 'package:bogin/src/content.dart';
 import 'package:bogin/src/progress.dart';
+import 'package:bogin/src/reminder.dart';
 import 'package:bogin/src/storage.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -117,5 +119,83 @@ void main() {
     await tap(tester, find.byTooltip('Sozlamalar'));
     await tap(tester, find.text('Toʻrtta javob tugmasi'));
     expect(p.fourButtons, isTrue);
+  });
+
+  group('daily reminder', () {
+    late bool allowed;
+    late bool grants;
+    late List<MethodCall> calls;
+
+    void phone(WidgetTester tester) {
+      calls = [];
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        const MethodChannel('bogin/reminder'),
+        (call) async {
+          calls.add(call);
+          if (call.method == 'ask') allowed = grants;
+          return switch (call.method) {
+            'allowed' || 'ask' => allowed,
+            _ => null,
+          };
+        },
+      );
+    }
+
+    MethodCall lastSet() => calls.lastWhere((c) => c.method == 'set');
+
+    testWidgets('turns on, changes hour and turns off', (tester) async {
+      allowed = false;
+      grants = true;
+      phone(tester);
+      final p = await start(tester, textScale: 1.6);
+      Reminder.follow(p);
+      await tester.pumpAndSettle();
+      expect(lastSet().arguments, {'hour': null, 'from': null});
+
+      await tap(tester, find.byTooltip('Sozlamalar'));
+      final toggle = find.widgetWithText(SwitchListTile, 'Kunlik eslatma');
+      await tester.scrollUntilVisible(toggle, 200);
+      await tap(tester, toggle);
+      expect(p.reminderHour, 20);
+      expect((lastSet().arguments as Map)['hour'], 20);
+
+      await tap(tester, find.text('20:00'));
+      await tap(tester, find.text('21:00').last);
+      expect((lastSet().arguments as Map)['hour'], 21);
+
+      await p.completeLesson(course.lessons.first);
+      await tester.pumpAndSettle();
+      expect((lastSet().arguments as Map)['from'], isNotNull);
+
+      await tap(tester, toggle);
+      expect(p.reminderHour, isNull);
+      expect((lastSet().arguments as Map)['hour'], isNull);
+    });
+
+    testWidgets('stays off when the phone refuses', (tester) async {
+      allowed = grants = false;
+      phone(tester);
+      final p = await start(tester);
+      await tap(tester, find.byTooltip('Sozlamalar'));
+      await tap(tester, find.widgetWithText(SwitchListTile, 'Kunlik eslatma'));
+      expect(p.reminderHour, isNull);
+      expect(find.byType(SnackBar), findsOneWidget);
+      await tap(tester, find.byType(SnackBarAction));
+      expect(calls.last.method, 'openSettings');
+    });
+
+    testWidgets('says so when permission was taken away later', (tester) async {
+      allowed = grants = false;
+      phone(tester);
+      final p = await start(tester);
+      await p.updateSettings(() => p.reminderHour = 20);
+      await tap(tester, find.byTooltip('Sozlamalar'));
+      expect(find.byIcon(Icons.notifications_off_outlined), findsOneWidget);
+      allowed = true;
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+      tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+      await tester.pumpAndSettle();
+      expect(find.text('20:00'), findsOneWidget);
+    });
   });
 }

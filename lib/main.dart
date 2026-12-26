@@ -6,6 +6,7 @@ import 'src/app.dart';
 import 'src/audio.dart';
 import 'src/content.dart';
 import 'src/progress.dart';
+import 'src/reminder.dart';
 import 'src/storage.dart';
 
 Future<void> main() async {
@@ -17,5 +18,6 @@ Future<void> main() async {
   });
   final course = await Course.load(rootBundle);
   final progress = await Progress.open(course, await openStorage());
+  Reminder.follow(progress);
   runApp(BoginApp(progress: progress, speaker: Speaker(course.audio)));
 }

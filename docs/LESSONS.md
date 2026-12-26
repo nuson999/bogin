@@ -12,6 +12,11 @@ public: keep entries impersonal. When a lesson stops being true, delete it and i
 
 ## Entries
 
+### 2026-12-26: A device test can fail because of the device
+- **Trigger:** the reminder test failed twice on Android 14 for reasons outside the app: the alarm dump also lists cancelled alarms, and the emulator's launcher froze and covered the app.
+- **Lesson:** take a picture and print the matched lines at each step, and look at them before changing the app or the check.
+- **Encoded in:** `tool/test_reminder.sh`
+
 ### 2026-12-26: A check can fail good recordings because of how it is set up
 - **Trigger:** 앞 failed for being heard as [압], which is right; 싸 and 모 lost to the rare spellings 쒀 and 몌 with every voice.
 - **Lesson:** when all voices fail the same text, suspect the check: compare how a word sounds, not how it is spelled, and prove a changed check on recordings that are wrong on purpose.

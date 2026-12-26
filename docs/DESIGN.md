@@ -8,6 +8,7 @@
 | Lesson | About 10 minutes: words, grammar match, dialogue, exercises, review cards |
 | Memory | FSRS at 90%, 10 new cards a day. Two buttons by default, four optional |
 | Audio | Supertonic 3, made ahead and shipped. MeloTTS was dropped: it says 바 as “da” and blurs 까, 타. `tool/judge.py` checks every take |
+| Reminder | Off by default. One a day at a chosen hour, only when cards are waiting; may come up to an hour late, which needs no exact-alarm permission. A backup does not carry it over |
 | App | Offline; no account, server, ads, tracking or in-app AI; backup file |
 | Text | Uzbek Latin; Russian glosses optional; romanisation only in the Hangul lessons |
 | Look | Light theme |
@@ -16,4 +17,4 @@
 | Distribution | Free limited-distribution account first, then Google Play |
 | Licences | Code MIT, lessons CC BY-NC 4.0, dictionary data CC BY-SA |
 
-Not built yet: daily reminder (one a day, off by default), levels after 1A.
+Not built yet: levels after 1A.

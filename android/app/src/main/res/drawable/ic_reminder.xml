@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- The app icon's shape; Android tints it with one colour. -->
+    <group android:translateX="-30" android:translateY="-29">
+        <path android:fillColor="#FFFFFF" android:pathData="M38,32H43V56H38ZM65,32H70V56H65ZM43,40H65V45H43ZM43,51H65V56H43ZM51.5,60H56.5V69H51.5ZM33,69H75V74H33Z" />
+    </group>
+</vector>

@@ -13,6 +13,7 @@ where the match breaks.
 
 - Original lessons, paced like the usual 1A to 4B levels. Hangul (8 lessons) and 1A (12 lessons) are in.
 - Words, endings and whole sentences come back just before you would forget them (FSRS, 90% target).
+- An optional reminder, at most once a day and only when cards are waiting.
 - Works fully offline. No account, ads or tracking. Progress can be saved to a backup file.
 
 ## Get the app
@@ -28,6 +29,7 @@ Signed versions appear under [Releases](../../releases).
 | `ci` | every push | format, analysis, tests |
 | `apk` | by hand | preview APK that installs beside the real app |
 | `apk` | tag `v*` | signed APK on the Releases page |
+| `reminder` | by hand | rings the daily reminder on two emulated Android versions |
 | `audio` | by hand | Korean recordings for new lesson text |
 
 ## Licences

@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
 import 'progress.dart';
+import 'reminder.dart';
 import 'theme.dart';
 
 class SettingsPage extends StatelessWidget {
@@ -55,6 +56,8 @@ class SettingsPage extends StatelessWidget {
                 value: p.showRussian,
                 onChanged: (v) => p.updateSettings(() => p.showRussian = v),
               ),
+              heading('Eslatma'),
+              const ReminderTiles(),
               heading('Zaxira nusxa'),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 16),

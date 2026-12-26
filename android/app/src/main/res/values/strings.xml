@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_channel">Kunlik eslatma</string>
+    <string name="reminder_title">Takrorlash vaqti keldi</string>
+    <string name="reminder_text">Takrorlash uchun kartalar sizni kutmoqda.</string>
+</resources>
