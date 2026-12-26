@@ -64,7 +64,8 @@ NEAR = {4: [8, 0, 18], 8: [4, 13], 18: [13, 20, 4], 13: [18, 8], 0: [4], 6: [12,
 
 
 class Judge:
-    def __init__(self, name: str = "openai/whisper-large-v3-turbo"):
+    def __init__(self, name: str = "openai/whisper-large-v3-turbo", neutral: dict | None = None):
+        """neutral: good recordings of lone syllables, {syllable: 16 kHz wave}."""
         import torch
         from transformers import WhisperForConditionalGeneration, WhisperProcessor
         self.torch = torch
@@ -77,7 +78,8 @@ class Judge:
         self.eot = t.eos_token_id
         import numpy as np
         self.silence = self.encode(np.zeros(16000, dtype="float32"))
-        self.prior: dict[str, float] = {}
+        self.neutral = neutral or {}
+        self.encoded: dict = {}
 
     def encode(self, wave16k):
         x = self.proc(wave16k, sampling_rate=16000, return_tensors="pt").input_features
@@ -100,13 +102,26 @@ class Judge:
                 out.append(row[len(self.head) - 1:len(i) - 2].sum().item())
         return out
 
+    def favour(self, text: str, all_: list[str]) -> list[float]:
+        """How much the recogniser likes each spelling whatever is said.
+
+        Measured on syllables that share neither consonant nor vowel with the text.
+        Silence alone overrates rare spellings: it made 싸 lose to 쒀 and 모 to 몌.
+        """
+        i, v, _ = split(text[0])
+        far = [t for t in self.neutral if split(t)[0] != i and split(t)[1] != v]
+        far = far[::max(1, len(far) // 14)][:14]
+        for t in far:
+            if t not in self.encoded:
+                self.encoded[t] = self.encode(self.neutral[t])
+        got = [self.logp(e, all_) for e in [self.encoded[t] for t in far] or [self.silence]]
+        return [sum(x) / len(x) for x in zip(*got)]
+
     def rank(self, wave16k, text: str) -> tuple[int, float, str]:
         """Rank among rivals, margin to the best rival, and the best match."""
         enc, all_ = self.encode(wave16k), rivals(text)
-        new = [t for t in all_ if t not in self.prior]
-        if new:
-            self.prior.update(zip(new, self.logp(self.silence, new)))
-        s = [a - self.prior[t] for a, t in zip(self.logp(enc, all_), all_)]
+        prior = self.favour(text, all_)
+        s = [a - p for a, p in zip(self.logp(enc, all_), prior)]
         order = sorted(range(len(s)), key=lambda n: -s[n])
         best = max(s[1:], default=s[0])
         return order.index(0) + 1, s[0] - best, all_[order[0]]

@@ -20,7 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/content/glosses_ru.json"
-SKIP = {"매일", "몇"}  # the dictionary's first gloss would mislead (“weekdays”, “several”)
+# The dictionary's first gloss would mislead: “weekdays”, “several”, “I”, “capital”, “to imprint”, “to rain”.
+SKIP = {"매일", "몇", "제", "서울", "찍다", "내리다"}
 CACHE = ROOT / "build/krdict.json"
 URL = ("https://krdict.korean.go.kr/rus/dicMarinerSearch/search"
        "?nation=rus&nationCode=10&mainSearchWord=")

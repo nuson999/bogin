@@ -14,7 +14,7 @@
     {"id": "banghak", "ko": "방학", "uz": "taʼtil"},
     {"id": "siheom", "ko": "시험", "uz": "imtihon"},
     {"id": "bihaenggi", "ko": "비행기", "uz": "samolyot"},
-    {"id": "tada", "ko": "타다", "uz": "minmoq, transportga chiqmoq", "note": "버스를 타요 — avtobusga chiqaman."},
+    {"id": "tada", "ko": "타다", "uz": "minmoq, transportga chiqmoq", "homograph": "2", "note": "버스를 타요 — avtobusga chiqaman."},
     {"id": "wae", "ko": "왜", "uz": "nega"},
     {"id": "kkok", "ko": "꼭", "uz": "albatta"},
     {"id": "doeda", "ko": "되다", "uz": "boʻlmoq", "note": "의사가 되다 — shifokor boʻlmoq. Oldidan 이/가 keladi."}

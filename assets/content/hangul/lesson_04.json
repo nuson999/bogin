@@ -34,7 +34,7 @@
     {"id": "yeoja", "ko": "여자", "uz": "ayol", "read": "yeo-ja"},
     {"id": "yori", "ko": "요리", "uz": "ovqat pishirish; taom", "read": "yo-ri"},
     {"id": "gae", "ko": "개", "uz": "it", "read": "gae"},
-    {"id": "bae", "ko": "배", "uz": "nok", "read": "bae", "note": "Bu soʻzning “qorin” va “kema” degan maʼnolari ham bor."},
+    {"id": "bae", "ko": "배", "uz": "nok", "homograph": "3", "read": "bae", "note": "Bu soʻzning “qorin” va “kema” degan maʼnolari ham bor."},
     {"id": "sigye", "ko": "시계", "uz": "soat (buyum)", "read": "si-gye"}
   ],
   "exercises": [

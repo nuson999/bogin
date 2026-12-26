@@ -16,7 +16,7 @@
     {"id": "yeodeol", "ko": "여덟", "uz": "sakkiz", "note": "[여덜] deb oʻqiladi."},
     {"id": "ahop", "ko": "아홉", "uz": "toʻqqiz"},
     {"id": "yeol", "ko": "열", "uz": "oʻn"},
-    {"id": "si", "ko": "시", "uz": "soat (vaqt aytganda)", "note": "한 시 — soat bir. Buyum boʻlgan soat — 시계."},
+    {"id": "si", "ko": "시", "uz": "soat (vaqt aytganda)", "homograph": "4", "note": "한 시 — soat bir. Buyum boʻlgan soat — 시계."},
     {"id": "ban", "ko": "반", "uz": "yarim"},
     {"id": "myeot", "ko": "몇", "uz": "necha, nechta"},
     {"id": "achim", "ko": "아침", "uz": "ertalab; nonushta"},

@@ -12,6 +12,11 @@ public: keep entries impersonal. When a lesson stops being true, delete it and i
 
 ## Entries
 
+### 2026-12-26: A check can fail good recordings because of how it is set up
+- **Trigger:** 앞 failed for being heard as [압], which is right; 싸 and 모 lost to the rare spellings 쒀 and 몌 with every voice.
+- **Lesson:** when all voices fail the same text, suspect the check: compare how a word sounds, not how it is spelled, and prove a changed check on recordings that are wrong on purpose.
+- **Encoded in:** `tool/judge.py`, `tool/make_audio.py`
+
 ### 2026-12-25: An ad-hoc cleanup deleted every recording and was pushed
 - **Trigger:** a one-off script misread the manifest, removed all clips, and the push ran although the tests had failed.
 - **Lesson:** prune recordings only with `make_audio.py --manifest`, and let a push depend on the exit code of the tests, not on their printed output.

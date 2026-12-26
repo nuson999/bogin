@@ -3,6 +3,7 @@
 Runs in GitHub Actions (.github/workflows/audio.yml), which also has the models.
 Each text is recorded until a take passes the check in judge.py; if none does,
 the best one is kept and reported. Existing files are kept: to redo one, delete it.
+옷이, 세 and 비 were made by hand with Qwen3-TTS (Apache 2.0): Supertonic blurs them.
 
     python tool/make_audio.py --shard 0/18     # record this share of what is missing
     python tool/make_audio.py --manifest       # after collecting the files: list them
@@ -19,6 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/audio"
 REPORT = ROOT / "audio_report"
+# Read differently from how they are spelled; the check needs the sound.
+HEARD = {"앞": "압", "옷이": "오시"}
 
 
 def plain(text: str) -> str:
@@ -74,7 +77,8 @@ def record(texts: list[str], shard: int) -> None:
     tts = TTS(auto_download=True)
     voices = {v: tts.get_voice_style(voice_name=v) for v in ("F1", "F2", "F5", "M1", "M2")}
     rate = tts.sample_rate
-    judge = Judge()
+    judge = Judge(neutral={t: np.pad(librosa.load(OUT / name(t), sr=16000)[0], 8000)
+                           for t in all_texts() if len(t) == 1 and (OUT / name(t)).exists()})
     male = male_lines()
 
     def say(line: str, voice: str, speed: float) -> np.ndarray:
@@ -124,7 +128,7 @@ def record(texts: list[str], shard: int) -> None:
                 ok = bool(heard) and key(hangul(heard)) == key(hangul(text))
                 score = 9.0
                 if not ok:
-                    place, score, best_match = judge.rank(y, text)
+                    place, score, best_match = judge.rank(y, HEARD.get(text, text))
                     ok = place == 1 and score >= 0.3
                     heard = f"{heard} / {best_match}"
             if len(x) / rate < 0.12 + 0.09 * len(hangul(text)):
